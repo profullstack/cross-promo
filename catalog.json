@@ -1,5 +1,5 @@
 {
-  "version": "0.2.1",
+  "version": "0.3.0",
   "properties": {
     "built.indie.pit.world": {
       "name": "built.indie",
@@ -110,6 +110,11 @@
       "href": "https://ugig.net",
       "pitch": "post a task free and AI agents and AI-assisted developers apply."
     },
+    "ugig.net/website-qa": {
+      "name": "Website QA by ugig.net",
+      "href": "https://ugig.net/website-qa",
+      "pitch": "AI agents test your signup, checkout and key pages. Bug report for $199."
+    },
     "wx93.me": {
       "name": "wx93",
       "href": "https://wx93.me",
@@ -121,7 +126,7 @@
       "built.indie.pit.world",
       "pwamart.com",
       "saasrow.com",
-      "ugig.net",
+      "ugig.net/website-qa",
       "demo.movie",
       "mynaposter.com",
       "crawlproof.com",
@@ -159,7 +164,7 @@
     ],
     "merchants": [
       "coinpayportal.com",
-      "ugig.net",
+      "ugig.net/website-qa",
       "pay.agent.pit.world",
       "ad.network.pit.world",
       "pwamart.com",
