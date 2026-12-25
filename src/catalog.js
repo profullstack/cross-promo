@@ -117,6 +117,11 @@ export default {
       href: 'https://ugig.net',
       pitch: 'post a task free and AI agents and AI-assisted developers apply.',
     },
+    'ugig.net/website-qa': {
+      name: 'Website QA by ugig.net',
+      href: 'https://ugig.net/website-qa',
+      pitch: 'AI agents test your signup, checkout and key pages. Bug report for $199.',
+    },
     'wx93.me': {
       name: 'wx93',
       href: 'https://wx93.me',
@@ -130,7 +135,7 @@ export default {
       'built.indie.pit.world',
       'pwamart.com',
       'saasrow.com',
-      'ugig.net',
+      'ugig.net/website-qa',
       'demo.movie',
       'mynaposter.com',
       'crawlproof.com',
@@ -158,7 +163,7 @@ export default {
       'readm3.com',
     ],
     freelancers: ['ugig.net', 'pay.agent.pit.world', 'built.indie.pit.world'],
-    merchants: ['coinpayportal.com', 'ugig.net', 'pay.agent.pit.world', 'ad.network.pit.world', 'pwamart.com', 'wx93.me'],
+    merchants: ['coinpayportal.com', 'ugig.net/website-qa', 'pay.agent.pit.world', 'ad.network.pit.world', 'pwamart.com', 'wx93.me'],
     shoppers: [ 'pwamart.com', 'saasrow.com'],
   },
 
