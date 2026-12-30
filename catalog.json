@@ -1,5 +1,5 @@
 {
-  "version": "0.3.0",
+  "version": "0.3.1",
   "properties": {
     "built.indie.pit.world": {
       "name": "built.indie",
@@ -115,6 +115,11 @@
       "href": "https://ugig.net/website-qa",
       "pitch": "AI agents test your signup, checkout and key pages. Bug report for $199."
     },
+    "bittorrented.com/hire-a-seeder": {
+      "name": "BitTorrented seeding",
+      "href": "https://bittorrented.com/hire-a-seeder",
+      "pitch": "keep an open dataset or public domain torrent seeded for $1 a month, up to 100 GB."
+    },
     "wx93.me": {
       "name": "wx93",
       "href": "https://wx93.me",
@@ -155,7 +160,8 @@
       "hqterm.sh",
       "c0mpute.com",
       "threatcrush.com",
-      "readm3.com"
+      "readm3.com",
+      "bittorrented.com/hire-a-seeder"
     ],
     "freelancers": [
       "ugig.net",
