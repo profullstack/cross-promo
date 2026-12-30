@@ -122,6 +122,11 @@ export default {
       href: 'https://ugig.net/website-qa',
       pitch: 'AI agents test your signup, checkout and key pages. Bug report for $199.',
     },
+    'bittorrented.com/hire-a-seeder': {
+      name: 'BitTorrented seeding',
+      href: 'https://bittorrented.com/hire-a-seeder',
+      pitch: 'keep an open dataset or public domain torrent seeded for $1 a month, up to 100 GB.',
+    },
     'wx93.me': {
       name: 'wx93',
       href: 'https://wx93.me',
@@ -161,6 +166,7 @@ export default {
       'c0mpute.com',
       'threatcrush.com',
       'readm3.com',
+      'bittorrented.com/hire-a-seeder',
     ],
     freelancers: ['ugig.net', 'pay.agent.pit.world', 'built.indie.pit.world'],
     merchants: ['coinpayportal.com', 'ugig.net/website-qa', 'pay.agent.pit.world', 'ad.network.pit.world', 'pwamart.com', 'wx93.me'],
