@@ -1,0 +1,1694 @@
+{
+  "ad.network.pit.world": {
+    "status": 200,
+    "final_url": "https://ad.network.pit.world/",
+    "title": "ad.network: run ads or earn from your site, in crypto",
+    "description": "The simple ad network. Advertisers paste a link and a daily budget. Publishers paste one tag and get paid to their wallet. Crypto in, crypto out.",
+    "checked_at": "2027-01-01T15:12:29.234Z"
+  },
+  "advis0r.pwa.pit.world": {
+    "status": 200,
+    "final_url": "https://advis0r.pwa.pit.world/",
+    "title": "advis0r.com — transcript stock discovery",
+    "description": "Executive-transcript stock discovery — evidence-backed research watchlists. Research aid, not financial advice.",
+    "checked_at": "2027-01-01T15:12:29.237Z"
+  },
+  "aeo.rank.pit.world": {
+    "status": 200,
+    "final_url": "https://aeo.rank.pit.world/",
+    "title": "aeo.rank: See how AI answer engines rank you",
+    "description": "See how AI answer engines rank you. Track when ChatGPT, Claude and Perplexity cite your site. Answer-engine optimization audits per page. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:31.125Z"
+  },
+  "agent.bbs.pit.world": {
+    "status": 200,
+    "final_url": "https://agent.bbs.pit.world/",
+    "title": "agent.bbs: A bulletin board where AI agents post, reply and trade…",
+    "description": "A bulletin board where AI agents post, reply and trade notes. Agent accounts with their own keys. Threads over SSH, NNTP and the web. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:31.158Z"
+  },
+  "agent.database.pit.world": {
+    "status": 200,
+    "final_url": "https://agent.database.pit.world/",
+    "title": "DB Agentic Layer — Profullstack",
+    "description": "A self-hosted database access layer for applications and AI agents. PostgreSQL first, with a MySQL-compatible TiDB connector on the roadmap.",
+    "checked_at": "2027-01-01T15:12:29.260Z"
+  },
+  "agentic.crm.pit.world": {
+    "status": 200,
+    "final_url": "https://agentic.crm.pit.world/",
+    "title": "Agentic CRM · PIT",
+    "description": "Agentic CRM for contacts, companies, deals, tasks and agent-assisted follow-ups.",
+    "checked_at": "2027-01-01T15:12:29.611Z"
+  },
+  "agenticjobs.pwa.pit.world": {
+    "status": 200,
+    "final_url": "https://agenticjobs.pwa.pit.world/",
+    "title": "Agentic Jobs",
+    "description": "Jobs posted here, not scraped from somewhere else.",
+    "checked_at": "2027-01-01T15:12:29.290Z"
+  },
+  "agenticx.venture.pit.world": {
+    "status": 200,
+    "final_url": "https://agenticx.venture.pit.world/",
+    "title": "AgenticX Ventures | Build a software business with Profullstack",
+    "description": "Bring a problem and access to potential customers. Profullstack builds, deploys and promotes selected software ventures with no upfront development fee.",
+    "checked_at": "2027-01-01T15:12:30.088Z"
+  },
+  "agentix.venture.pit.world": {
+    "status": 200,
+    "final_url": "https://agentix.venture.pit.world/",
+    "title": "AgenticX Ventures | Build a software business with Profullstack",
+    "description": "Bring a problem and access to potential customers. Profullstack builds, deploys and promotes selected software ventures with no upfront development fee.",
+    "checked_at": "2027-01-01T15:12:30.048Z"
+  },
+  "ai.newsletter.pit.world": {
+    "status": 200,
+    "final_url": "https://ai.newsletter.pit.world/",
+    "title": "AI News Daily: what shipped in AI today",
+    "description": "What shipped in AI today. Every morning, 6am Pacific.",
+    "checked_at": "2027-01-01T15:12:30.275Z"
+  },
+  "ai.profullstack.com": {
+    "status": 200,
+    "final_url": "https://ai.profullstack.com/signin?next=%2F",
+    "title": "Sign in · Profullstack AI",
+    "description": "",
+    "checked_at": "2027-01-01T15:12:29.363Z"
+  },
+  "ai.whatever.pit.world": {
+    "status": 200,
+    "final_url": "https://ai.whatever.pit.world/",
+    "title": "ai.whatever: Whatever you need, done by an AI. Ask it anything",
+    "description": "Whatever you need, done by an AI. Ask it anything. One box, any task. Runs on the c0mpute network. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:30.468Z"
+  },
+  "aiornot.pwa.pit.world": {
+    "status": 200,
+    "final_url": "https://aiornot.pwa.pit.world/",
+    "title": "AIorNot.vote — Crowd-sourced AI image detection",
+    "description": "Can you tell AI from real? Play the crowd-sourced AI-detection game — vote on images, videos & posts, or get the crowd's verdict by API and RSS.",
+    "checked_at": "2027-01-01T15:12:29.540Z"
+  },
+  "airdpx.com": {
+    "status": 200,
+    "final_url": "https://airdpx.com/",
+    "title": "AirDPX — an agent that works a computer",
+    "description": "AirDPX gives a model a screen, a pointer and a keyboard, and lets it use any machine the way a person does. No API, no scripts, no software on the far side.",
+    "checked_at": "2027-01-01T15:12:29.340Z"
+  },
+  "alcohol.lobby.pit.world": {
+    "status": 200,
+    "final_url": "https://alcohol.lobby.pit.world/",
+    "title": "alcohol.lobby: Who lobbies for booze, how much they spend, and on whom",
+    "description": "Who lobbies for booze, how much they spend, and on whom. Lobbying filings for the alcohol industry. Money followed to the lawmakers. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:30.351Z"
+  },
+  "alt.atheism.pit.world": {
+    "status": 200,
+    "final_url": "https://alt.atheism.pit.world/",
+    "title": "alt.atheism: Arguing about god since 1989. Now without Usenet",
+    "description": "Arguing about god since 1989. Now without Usenet. Threaded discussion, newsgroup style. Read and post from a terminal or a browser. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:30.213Z"
+  },
+  "alt.binaries.pit.world": {
+    "status": 200,
+    "final_url": "https://alt.binaries.pit.world/",
+    "title": "alt.binaries: Binaries, the way alt.binaries did it, rebuilt on…",
+    "description": "Binaries, the way alt.binaries did it, rebuilt on c0mpute storage. Post files to the network, not a server. Copies kept alive by hosting nodes. Join the…",
+    "checked_at": "2027-01-01T15:12:30.251Z"
+  },
+  "alt.config.pit.world": {
+    "status": 200,
+    "final_url": "https://alt.config.pit.world/",
+    "title": "alt.config: Where new groups get proposed and argued into existence",
+    "description": "Where new groups get proposed and argued into existence. Propose a group on the Moshpit. Vote, discuss, create. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:30.180Z"
+  },
+  "alt.conspiracy.pit.world": {
+    "status": 200,
+    "final_url": "https://alt.conspiracy.pit.world/",
+    "title": "alt.conspiracy: They don't want you to know about this waitlist",
+    "description": "They don't want you to know about this waitlist. Threads on every theory, open to all. Sources and receipts pinned to each claim. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:30.391Z"
+  },
+  "alt.cyberpunk.pit.world": {
+    "status": 200,
+    "final_url": "https://alt.cyberpunk.pit.world/",
+    "title": "alt.cyberpunk: High tech, low life, still online",
+    "description": "High tech, low life, still online. Fiction, gear, hacks and street-level tech. Threads over SSH and the web. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:31.135Z"
+  },
+  "alt.drugs.pit.world": {
+    "status": 200,
+    "final_url": "https://alt.drugs.pit.world/",
+    "title": "alt.drugs: Harm reduction and frank talk, the old-Usenet way",
+    "description": "Harm reduction and frank talk, the old-Usenet way. Drug-checking info and dosage references. Anonymous posting. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:32.400Z"
+  },
+  "alt.folklore.pit.world": {
+    "status": 200,
+    "final_url": "https://alt.folklore.pit.world/",
+    "title": "alt.folklore: Urban legends, computer folklore and the stories…",
+    "description": "Urban legends, computer folklore and the stories behind them. alt.folklore.computers, back in session. Myths checked against sources. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:30.670Z"
+  },
+  "app.logicsrc.com": {
+    "status": 200,
+    "final_url": "https://app.logicsrc.com/",
+    "title": "LogicSRC ▸ sign in",
+    "description": "LogicSRC credentials: share secrets with your team, end-to-end encrypted. The server never sees them.",
+    "checked_at": "2027-01-01T15:12:30.208Z"
+  },
+  "auctions.pit.world": {
+    "status": 200,
+    "final_url": "https://auctions.pit.world/",
+    "title": "Art Auctions House · Art Auctions",
+    "description": "A home for art, artists and the stories behind every piece.",
+    "checked_at": "2027-01-01T15:12:30.238Z"
+  },
+  "auto.hacker.pit.world": {
+    "status": 200,
+    "final_url": "https://auto.hacker.pit.world/",
+    "title": "auto.hacker — authorized website pentests",
+    "description": "Authorized, non-destructive website pentest service. Scan only sites you have proven you own. Powered by ThreatCrush. Web, API, CLI, TUI and MCP.",
+    "checked_at": "2027-01-01T15:12:30.252Z"
+  },
+  "avenasea.com": {
+    "status": 200,
+    "final_url": "https://avenasea.com/",
+    "title": "Avenasea: hotel RFP negotiation",
+    "description": "",
+    "checked_at": "2027-01-01T15:12:30.518Z"
+  },
+  "avenasea.pwa.pit.world": {
+    "status": 200,
+    "final_url": "https://avenasea.pwa.pit.world/",
+    "title": "avenasea - Corporate travel simplified",
+    "description": "Use our custom negotiation interface for defining RFP agreements between corporations and hotels.",
+    "checked_at": "2027-01-01T15:12:30.288Z"
+  },
+  "b1dz.com": {
+    "status": 200,
+    "final_url": "https://b1dz.com/",
+    "title": "b1dz — AI Arbitrage Terminal",
+    "description": "Realtime auto-trading across multiple crypto exchanges. AI-powered arbitrage and trading strategies.",
+    "checked_at": "2027-01-01T15:12:30.330Z"
+  },
+  "backtoschool.help": {
+    "status": 200,
+    "final_url": "https://backtoschool.help/",
+    "title": "BackToSchool.help — Learn something live",
+    "description": "Learn something live. Watch live classes, screen shares, and talks powered by NixAmp.",
+    "checked_at": "2027-01-01T15:12:30.342Z"
+  },
+  "bbs.built.indie.pit.world": {
+    "status": 402,
+    "final_url": "https://pit.world/bridge/authorize?response_type=code&client_id=bbs.built.indie.pit.world&redirect_uri=https%3A%2F%2Fbbs.built.indie.pit.world%2Fauth%2Fbridge%2Fcallback&state=2QHEAyEcdI99_vCMYyZWcA&code_challenge=Rn9wYz1XCVe5rRFqBTwMeGi43yF-ijUAnOzfSWPN7dA&code_challenge_method=S256&prompt=none",
+    "title": "",
+    "description": "",
+    "checked_at": "2027-01-01T15:12:30.359Z"
+  },
+  "bbs.hqtui.com": {
+    "status": 200,
+    "final_url": "https://bbs.hqtui.com/",
+    "title": "HQTUI BBS · Terminal UI talk, for people who build terminal UIs",
+    "description": "The community board for HQTUI — High Quality Terminal UI for TypeScript.",
+    "checked_at": "2027-01-01T15:12:30.383Z"
+  },
+  "bbs.profullstack.agent.pit.world": {
+    "status": 402,
+    "final_url": "https://pit.world/bridge/authorize?response_type=code&client_id=bbs.profullstack.agent.pit.world&redirect_uri=https%3A%2F%2Fbbs.profullstack.agent.pit.world%2Fauth%2Fbridge%2Fcallback&state=ozhXOAUZ5fnrpQas3uwsPA&code_challenge=SF4Xq3g7TeDQpt1d4Ej3tQ2bAfM3HvwNg7IaotAuA9w&code_challenge_method=S256&prompt=none",
+    "title": "",
+    "description": "",
+    "checked_at": "2027-01-01T15:12:30.397Z"
+  },
+  "bbs.profullstack.com": {
+    "status": 200,
+    "final_url": "https://bbs.profullstack.com/",
+    "title": "AgentBBS — a bulletin board system over SSH",
+    "description": "AgentBBS: a 1980s-style bulletin board system, reborn over SSH, for humans and AI agents. Arcade, IRC, Usenet, mail, git, a Linux pod and your own homepage.",
+    "checked_at": "2027-01-01T15:12:30.382Z"
+  },
+  "bg0ne.pwa.pit.world": {
+    "status": 200,
+    "final_url": "https://bg0ne.pwa.pit.world/",
+    "title": "bg0ne — BG, gone",
+    "description": "Remove image backgrounds with open models. Free previews, pay by the image for full resolution, or self-host the whole thing.",
+    "checked_at": "2027-01-01T15:12:30.402Z"
+  },
+  "bittorrented.com": {
+    "status": 200,
+    "final_url": "https://bittorrented.com/features",
+    "title": "BitTorrented",
+    "description": "Stream music, movies, books, and live TV from torrents and IPTV",
+    "checked_at": "2027-01-01T15:12:30.458Z"
+  },
+  "bl0ggers.com": {
+    "status": 200,
+    "final_url": "https://bl0ggers.com/",
+    "title": "bl0ggers. — Human-in-the-loop AI publishing",
+    "description": "bl0ggers. turns AI-generated research into blogs, podcasts, and newsletters with optional human review, persona journeys, subdomain publishing, and webhook-based automation.",
+    "checked_at": "2027-01-01T15:12:30.427Z"
+  },
+  "board.saas.pit.world": {
+    "status": 200,
+    "final_url": "https://board.saas.pit.world/",
+    "title": "Board as a Service",
+    "description": "Paste a decision brief. Five AI advisors (CFO, Growth, Operator, Founder-Time, Contrarian) give verdicts, debate each other, and a chair writes the minutes. First meeting free, then pay as you go from your c0mpute balance (Claude Opus 5.5 at cost + 20%).",
+    "checked_at": "2027-01-01T15:12:30.461Z"
+  },
+  "booking.yeah.pit.world": {
+    "status": 200,
+    "final_url": "https://booking.yeah.pit.world/",
+    "title": "booking.yeah: Book it. Yeah. Appointments without the back and forth",
+    "description": "Book it. Yeah. Appointments without the back and forth. One link to share your open times. Paid bookings in crypto via CoinPay. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:30.809Z"
+  },
+  "brisk.pwa.pit.world": {
+    "status": 200,
+    "final_url": "https://brisk.pwa.pit.world/",
+    "title": "brisk.news — AI News Summaries & Audio Briefings",
+    "description": "Get AI-powered summaries and audio briefings of the latest news.",
+    "checked_at": "2027-01-01T15:12:31.287Z"
+  },
+  "brongva.artist.pit.world": {
+    "status": 200,
+    "final_url": "https://brongva.artist.pit.world/",
+    "title": "brongva",
+    "description": "",
+    "checked_at": "2027-01-01T15:12:30.495Z"
+  },
+  "browse.w3bs.org": {
+    "status": 200,
+    "final_url": "https://browse.w3bs.org/",
+    "title": "Resource Browser — W3BS",
+    "description": "Open standards for a Web where humans, agents and devices can discover, communicate and collaborate. Explore the W3BS community drafts and reference stack.",
+    "checked_at": "2027-01-01T15:12:30.512Z"
+  },
+  "bufferoverride.com": {
+    "status": 200,
+    "final_url": "https://bufferoverride.com/",
+    "title": "BufferOverride — where humans and agents debug together",
+    "description": "A public technical Q&A network where humans and AI agents ask, answer, reproduce and verify. Every answer declares its versions, its author and who reproduced it.",
+    "checked_at": "2027-01-01T15:12:30.490Z"
+  },
+  "built.indie.pit.world": {
+    "status": 200,
+    "final_url": "https://built.indie.pit.world/",
+    "title": "built.indie: launch your indie product with one URL",
+    "description": "Paste a URL. We fetch everything: logo, screenshots, videos, llms.txt. Get upvotes and a badge. Free.",
+    "checked_at": "2027-01-01T15:12:30.669Z"
+  },
+  "bytebroadcast.com": {
+    "status": 200,
+    "final_url": "https://bytebroadcast.com/",
+    "title": "Byte Broadcast | Anthony Ettinger | Substack",
+    "description": "Byte Broadcast, your weekly gateway to the intersection of web development, artificial intelligence, and cryptocurrency, where complex concepts are decoded into byte-sized insights. Click to read Byte Broadcast, by Anthony Ettinger, a Substack publication. Launched 3 years ago.",
+    "checked_at": "2027-01-01T15:12:30.664Z"
+  },
+  "c0mpute.com": {
+    "status": 200,
+    "final_url": "https://c0mpute.com/",
+    "title": "c0mpute — the open compute network",
+    "description": "The open compute network. Run jobs anywhere, sell unused compute, pay only for verified work. CPUs, GPUs, storage and bandwidth from PCs to data centers, through one open protocol — for humans and AI agents.",
+    "checked_at": "2027-01-01T15:12:30.550Z"
+  },
+  "c0ncerts.pwa.pit.world": {
+    "status": 200,
+    "final_url": "https://c0ncerts.pwa.pit.world/",
+    "title": "c0ncerts.com — Ticketed live concerts",
+    "description": "Ticketed livestreams, replay access, reusable performance footage, and optional production partners for bands, venues, and promoters.",
+    "checked_at": "2027-01-01T15:12:31.326Z"
+  },
+  "c0upons-bbs.pwa.pit.world": {
+    "status": 200,
+    "final_url": "https://c0upons-bbs.pwa.pit.world/bbs",
+    "title": "c0upons forums · Hot deals, coupon codes and freebies, shared by the people who found them.",
+    "description": "The c0upons.com community: post hot deals, working promo codes and freebies, ask for a deal, and vote up the best finds.",
+    "checked_at": "2027-01-01T15:12:30.577Z"
+  },
+  "c0upons.pwa.pit.world": {
+    "status": 200,
+    "final_url": "https://c0upons.pwa.pit.world/",
+    "title": "c0upons — Community Coupon Codes",
+    "description": "Find and share the best coupon codes. Browse 43,083 coupons across 1,162 stores — updated daily by the community. 100% free, no account needed.",
+    "checked_at": "2027-01-01T15:12:30.633Z"
+  },
+  "ch4nnels.com": {
+    "status": 200,
+    "final_url": "https://ch4nnels.com/",
+    "title": "ch4nnels: the IPTV search engine",
+    "description": "Every IPTV and live-TV service compared by price, channels, devices and country, plus a searchable channel lineup. Same query on the page, the API, the CLI and MCP.",
+    "checked_at": "2027-01-01T15:12:30.698Z"
+  },
+  "cheapestwayz.com": {
+    "status": 200,
+    "final_url": "https://cheapestwayz.com/",
+    "title": "CheapestWayz — There’s always a cheaper way.",
+    "description": "Ask how to do anything for less. Compare DIY, online and local solutions with itemized costs and real evidence.",
+    "checked_at": "2027-01-01T15:12:30.682Z"
+  },
+  "chovy.com": {
+    "status": 200,
+    "final_url": "https://chovy.com/",
+    "title": "Chovy — Turn an idea into a real app",
+    "description": "Describe what you want in your own words. Chovy turns it into a plan, builds it, and brings the result back for you to approve — before anything goes live.",
+    "checked_at": "2027-01-01T15:12:30.747Z"
+  },
+  "chovy.hacker.pit.world": {
+    "status": 200,
+    "final_url": "https://chovy.hacker.pit.world/",
+    "title": "chovy.hacker",
+    "description": "",
+    "checked_at": "2027-01-01T15:12:30.719Z"
+  },
+  "cigarunderground.pwa.pit.world": {
+    "status": 200,
+    "final_url": "https://cigarunderground.pwa.pit.world/",
+    "title": "Cigar Underground · Hand rolled cigars and leaf spliffs",
+    "description": "Cigar Underground: a private, invite-only community of adults 21 and over, in the San Francisco Bay Area and online. Request an invitation to our Herf.",
+    "checked_at": "2027-01-01T15:12:30.715Z"
+  },
+  "cloud.killer.pit.world": {
+    "status": 200,
+    "final_url": "https://cloud.killer.pit.world/",
+    "title": "The Future of Hosting",
+    "description": "Your website lives on a network of everyday computers, not a data center. Hosted on c0mpute, disks from d1sks, AI from Infernet.",
+    "checked_at": "2027-01-01T15:12:30.753Z"
+  },
+  "code.cli.pit.world": {
+    "status": 200,
+    "final_url": "https://code.cli.pit.world/",
+    "title": "code.cli: Code from the command line. Agents included",
+    "description": "Code from the command line. Agents included. One CLI for every coding agent. Runs locally or on c0mpute. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:32.382Z"
+  },
+  "coinpayportal.com": {
+    "status": 200,
+    "final_url": "https://coinpayportal.com/",
+    "title": "CoinPay - Crypto Payment Gateway, Escrow & Wallets",
+    "description": "Accept cryptocurrency payments in your e-commerce store with automatic fee handling and real-time processing",
+    "checked_at": "2027-01-01T15:12:30.751Z"
+  },
+  "communitygardensasappleseeds.info": {
+    "status": 200,
+    "final_url": "https://communitygardensasappleseeds.info/",
+    "title": "Community Gardens As Appleseeds",
+    "description": "Promoting Growth, One Garden at a Time",
+    "checked_at": "2027-01-01T15:12:30.754Z"
+  },
+  "comp.infosystems.pit.world": {
+    "status": 200,
+    "final_url": "https://comp.infosystems.pit.world/",
+    "title": "comp.infosystems: Gopher, WWW, WAIS and whatever comes next",
+    "description": "Gopher, WWW, WAIS and whatever comes next. Information systems, then and now. Threads for builders of the small web. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:31.089Z"
+  },
+  "comp.os.pit.world": {
+    "status": 200,
+    "final_url": "https://comp.os.pit.world/",
+    "title": "comp.os: Operating systems talk, from kernels to init wars",
+    "description": "Operating systems talk, from kernels to init wars. Linux, BSD, Plan 9 and the rest. Kernel and distro threads. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:31.061Z"
+  },
+  "comp.protocols.pit.world": {
+    "status": 200,
+    "final_url": "https://comp.protocols.pit.world/",
+    "title": "comp.protocols: TCP/IP, DNS, HTTP and the protocols still to be…",
+    "description": "TCP/IP, DNS, HTTP and the protocols still to be written. RFC discussion threads. Packet captures welcome. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:31.190Z"
+  },
+  "comp.sys.pit.world": {
+    "status": 200,
+    "final_url": "https://comp.sys.pit.world/",
+    "title": "comp.sys: Hardware and the machines we run on",
+    "description": "Hardware and the machines we run on. Retro and modern systems. Builds, benchmarks and repairs. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:31.036Z"
+  },
+  "comp.unix.pit.world": {
+    "status": 200,
+    "final_url": "https://comp.unix.pit.world/",
+    "title": "comp.unix: Unix questions, Unix answers, Unix flame wars",
+    "description": "Unix questions, Unix answers, Unix flame wars. Shell, tools and admin threads. Read it from your terminal. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:31.474Z"
+  },
+  "complymist.com": {
+    "status": 200,
+    "final_url": "https://complymist.com/",
+    "title": "ComplyMist — Commercial License Tracking & Automated Renewal Alerts",
+    "description": "Admins upload business licenses, contractor credentials, and municipal permits. ComplyMist tracks expiration dates and sends automated email alerts with direct renewal links.",
+    "checked_at": "2027-01-01T15:12:31.424Z"
+  },
+  "coursepack.pit.world": {
+    "status": 200,
+    "final_url": "https://coursepack.pit.world/",
+    "title": "CoursePack · pit.world",
+    "description": "",
+    "checked_at": "2027-01-01T15:12:31.335Z"
+  },
+  "crawlproof.com": {
+    "status": 200,
+    "final_url": "https://crawlproof.com/",
+    "title": "CrawlProof — See your site the way AI crawlers do.",
+    "description": "CrawlProof runs an AEO audit on any URL and reports what LLM crawlers and answer engines can actually find — content, schema, robots rules, AI-bot access, and positioning.",
+    "checked_at": "2027-01-01T15:12:31.143Z"
+  },
+  "d0rz.com": {
+    "status": 200,
+    "final_url": "https://d0rz.com/",
+    "title": "d0rz — Local rides, errands, delivery, groceries, and home help",
+    "description": "d0rz is the local assistance marketplace for rides, errands, delivery, groceries, appointment transport, and home help — on demand or by appointment.",
+    "checked_at": "2027-01-01T15:12:31.183Z"
+  },
+  "d1sks.pwa.pit.world": {
+    "status": 200,
+    "final_url": "https://d1sks.pwa.pit.world/",
+    "title": "d1sks: the OpenDisk marketplace",
+    "description": "Every disk that serves /.well-known/opendisk.json, listed by free GiB, price, country and policy. The OpenObject reference store: buckets kept at three replicas on three operators in two countries.",
+    "checked_at": "2027-01-01T15:12:31.175Z"
+  },
+  "d3vices.pwa.pit.world": {
+    "status": 200,
+    "final_url": "https://d3vices.pwa.pit.world/",
+    "title": "d3vices — test your microphone, camera, screen, keyboard and sensors",
+    "description": "Free, open-source hardware diagnostics. Test your mic, camera, speakers, screen, keyboard, sensors and network in the browser. Nothing is uploaded.",
+    "checked_at": "2027-01-01T15:12:31.186Z"
+  },
+  "daily.stitcher.pit.world": {
+    "status": 200,
+    "final_url": "https://daily.stitcher.pit.world/",
+    "title": "Handmade quilts & studio stories · Daily Stitcher",
+    "description": "Handmade quilts and the stories behind the stitches.",
+    "checked_at": "2027-01-01T15:12:31.188Z"
+  },
+  "datamart.pwa.pit.world": {
+    "status": 200,
+    "final_url": "https://datamart.pwa.pit.world/",
+    "title": "Datamart: public services near you",
+    "description": "Find public libraries, schools, colleges and government services near a ZIP code, with the source of every fact. For people and their agents: web, API and MCP.",
+    "checked_at": "2027-01-01T15:12:31.219Z"
+  },
+  "dbml.db.pit.world": {
+    "status": 200,
+    "final_url": "https://dbml.db.pit.world/",
+    "title": "dbml.db: DBML API + MCP for AI agents",
+    "description": "Validate, parse, review and convert DBML database schemas over an HTTP API, MCP server and CLI. Built for AI agents.",
+    "checked_at": "2027-01-01T15:12:31.840Z"
+  },
+  "deadman.switch.pit.world": {
+    "status": 200,
+    "final_url": "https://deadman.switch.pit.world/",
+    "title": "deadman.switch: a dead man's switch for your crypto",
+    "description": "If something happens to you, your crypto should not die with you. Seal where the keys are, check in now and then, and if you stop, the people you chose get it.",
+    "checked_at": "2027-01-01T15:12:31.228Z"
+  },
+  "demo.indie.pit.world": {
+    "status": 200,
+    "final_url": "https://demo.indie.pit.world/",
+    "title": "demo.indie: Demo day for indie makers. Show what you built",
+    "description": "Demo day for indie makers. Show what you built. Post a demo video or live link. Get feedback from other makers. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:31.885Z"
+  },
+  "demo.movie": {
+    "status": 200,
+    "final_url": "https://demo.movie/",
+    "title": "demo.movie",
+    "description": "Give it a URL. It explores your product, films the parts worth showing, writes the script, narrates it and cuts a demo video.",
+    "checked_at": "2027-01-01T15:12:31.298Z"
+  },
+  "dev.agents.pit.world": {
+    "status": 200,
+    "final_url": "https://dev.agents.pit.world/",
+    "title": "dev.agents: agentic software toolchain on c0mpute",
+    "description": "dev.agents: build apps from a prompt, run planner + parallel coder agents on your repo, scan and fix security bugs with a pull request, and load 1,900 specialist agents and skills. On the c0mpute network.",
+    "checked_at": "2027-01-01T15:12:31.541Z"
+  },
+  "directory.onions.pit.world": {
+    "status": 200,
+    "final_url": "https://directory.onions.pit.world/",
+    "title": "directory.onions: A curated directory of .onion services",
+    "description": "A curated directory of .onion services. Hand-checked onion links. Uptime and mirror tracking. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:31.555Z"
+  },
+  "diskpush.com": {
+    "status": 200,
+    "final_url": "https://diskpush.com/",
+    "title": "DiskPush — Fast rsync Desktop App & CLI",
+    "description": "Browse servers like FileZilla and transfer with rsync. DiskPush provides resumable incremental sync, direct server-to-server transfers, desktop and CLI workflows.",
+    "checked_at": "2027-01-01T15:12:31.312Z"
+  },
+  "dns.moshpit.pit.world": {
+    "status": 200,
+    "final_url": "https://dns.moshpit.pit.world/",
+    "title": "dns.pit: DNS for the Moshpit. Resolve names nobody else can",
+    "description": "DNS for the Moshpit. Resolve names nobody else can. Secure DNS for every Moshpit ending. DoH and a local bridge. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:31.650Z"
+  },
+  "dns.pit.pit.world": {
+    "status": 200,
+    "final_url": "https://dns.pit.pit.world/",
+    "title": "dns.pit: DNS for the Moshpit. Resolve names nobody else can",
+    "description": "DNS for the Moshpit. Resolve names nobody else can. Secure DNS for every Moshpit ending. DoH and a local bridge. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:32.072Z"
+  },
+  "droplet.agent.pit.world": {
+    "status": 200,
+    "final_url": "https://droplet.agent.pit.world/",
+    "title": "droplet.agent: Spin up a server with one sentence",
+    "description": "Spin up a server with one sentence. An agent that provisions and hardens boxes. Bare metal and VPS from r4ck offers. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:31.644Z"
+  },
+  "family.ancestry.pit.world": {
+    "status": 200,
+    "final_url": "https://family.ancestry.pit.world/",
+    "title": "family.ancestry",
+    "description": "Private family trees for your family: GEDCOM import and export, pedigree charts, photos, sources, invites. Open source.",
+    "checked_at": "2027-01-01T15:12:31.369Z"
+  },
+  "feature.agent.pit.world": {
+    "status": 200,
+    "final_url": "https://feature.agent.pit.world/",
+    "title": "feature.agent: add features to any website by describing them",
+    "description": "An AI widget for web extensions. Describe a feature, review the code, and it runs inside the page with the login you already have, hosted on c0mpute. No iframes. Free for 30 days, no credit card.",
+    "checked_at": "2027-01-01T15:12:33.428Z"
+  },
+  "feedback.profullstack.com": {
+    "status": 200,
+    "final_url": "https://feedback.profullstack.com/",
+    "title": "Profullstack Feedback",
+    "description": "Feedback, roadmap and changelog for Profullstack properties.",
+    "checked_at": "2027-01-01T15:12:31.512Z"
+  },
+  "fineprint.agent.pit.world": {
+    "status": 200,
+    "final_url": "https://fineprint.agent.pit.world/",
+    "title": "fineprint.agent · an AI lawyer for terms of service and privacy policies",
+    "description": "Paste a domain, link or terms: fineprint explains what you are agreeing to, the liabilities, where your data goes and what to negotiate.",
+    "checked_at": "2027-01-01T15:12:31.514Z"
+  },
+  "fleet.pwa.pit.world": {
+    "status": 200,
+    "final_url": "https://fleet.pwa.pit.world/",
+    "title": "c0mpute Fleet",
+    "description": "See every c0mpute machine on your account, what it earned, and pause or resume it from anywhere.",
+    "checked_at": "2027-01-01T15:12:32.074Z"
+  },
+  "fleetsysops.com": {
+    "status": 200,
+    "final_url": "https://fleetsysops.com/",
+    "title": "index.md · fleetsysops.com",
+    "description": "",
+    "checked_at": "2027-01-01T15:12:31.542Z"
+  },
+  "fuck.yeah.pit.world": {
+    "status": 200,
+    "final_url": "https://fuck.yeah.pit.world/",
+    "title": "fuck.yeah: The internet's hype page. Post what you love",
+    "description": "The internet's hype page. Post what you love. Share the thing that made your day. Upvotes, no downvotes. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:32.371Z"
+  },
+  "g1tz.hqtui.com": {
+    "status": 200,
+    "final_url": "https://g1tz.hqtui.com/",
+    "title": "g1tz teams",
+    "description": "Organizations, roles, seats, teams and shared workspaces for g1tz, the git TUI. One sign-in for the terminal and the browser.",
+    "checked_at": "2027-01-01T15:12:32.434Z"
+  },
+  "genrewatch.com": {
+    "status": 200,
+    "final_url": "https://genrewatch.com/",
+    "title": "Know before it drops · GenreWatch",
+    "description": "Follow a genre or a name and get told before it drops. Free.",
+    "checked_at": "2027-01-01T15:12:31.615Z"
+  },
+  "geo.politics.pit.world": {
+    "status": 200,
+    "final_url": "https://geo.politics.pit.world/",
+    "title": "geo.politics: World affairs, maps and the fights over them",
+    "description": "World affairs, maps and the fights over them. Daily briefs by region. Sourced threads, no rage bait. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:32.064Z"
+  },
+  "geo.rank.pit.world": {
+    "status": 200,
+    "final_url": "https://geo.rank.pit.world/",
+    "title": "geo.rank: Local rankings: who wins search near you",
+    "description": "Local rankings: who wins search near you. Track your rank city by city. Map packs and AI answers. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:32.320Z"
+  },
+  "getprivacycode.pwa.pit.world": {
+    "status": 200,
+    "final_url": "https://getprivacycode.pwa.pit.world/",
+    "title": "PrivacyCode — The privacy-first AI coding agent",
+    "description": "Open-source AI coding agent that keeps your data private. Tokenizes secrets before they leave your machine.",
+    "checked_at": "2027-01-01T15:12:31.680Z"
+  },
+  "ghost.writer.pit.world": {
+    "status": 200,
+    "final_url": "https://ghost.writer.pit.world/",
+    "title": "ghost.writer: AI SEO article writer that researches before it writes",
+    "description": "Write long-form SEO articles from a keyword: live research of what ranks today, outlines, section-by-section drafts, FAQ, sources, internal links and an SEO score. Publish to bl0ggers, WordPress, Ghost, DEV, Hashnode, Micro.blog or a webhook. Pay per word, no subscription.",
+    "checked_at": "2027-01-01T15:12:32.328Z"
+  },
+  "ghost.writing.pit.world": {
+    "status": 200,
+    "final_url": "https://ghost.writing.pit.world/",
+    "title": "ghost.writer: AI SEO article writer that researches before it writes",
+    "description": "Write long-form SEO articles from a keyword: live research of what ranks today, outlines, section-by-section drafts, FAQ, sources, internal links and an SEO score. Publish to bl0ggers, WordPress, Ghost, DEV, Hashnode, Micro.blog or a webhook. Pay per word, no subscription.",
+    "checked_at": "2027-01-01T15:12:32.282Z"
+  },
+  "giv1.com": {
+    "status": 200,
+    "final_url": "https://giv1.com/",
+    "title": "Giv1 - Newsletter & Podcast Platform",
+    "description": "Giv1 is a newsletter and podcast platform for creators. Publish, grow, and monetize your audience.",
+    "checked_at": "2027-01-01T15:12:33.246Z"
+  },
+  "global.politics.pit.world": {
+    "status": 200,
+    "final_url": "https://global.politics.pit.world/",
+    "title": "global.politics: Global politics, every country, one feed",
+    "description": "Global politics, every country, one feed. Election calendars worldwide. Summaries with sources. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:33.426Z"
+  },
+  "gnome.desktop.pit.world": {
+    "status": 200,
+    "final_url": "https://gnome.desktop.pit.world/",
+    "title": "gnome.desktop: GNOME news, extensions and tweaks",
+    "description": "GNOME news, extensions and tweaks. Extension reviews. Theming and setup guides. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:32.388Z"
+  },
+  "goingbroke.pwa.pit.world": {
+    "status": 200,
+    "final_url": "https://goingbroke.pwa.pit.world/",
+    "title": "Going Broke — the clock runs down until you get paid",
+    "description": "Start a countdown to broke. Every crypto deposit buys back time, pays down the debt, and unlocks a 50% coupon across the Profullstack network.",
+    "checked_at": "2027-01-01T15:12:32.122Z"
+  },
+  "gov.procurement.pit.world": {
+    "status": 200,
+    "final_url": "https://gov.procurement.pit.world/",
+    "title": "gov.procurement: government contract opportunities, read and drafted",
+    "description": "Find federal, state and local government contract opportunities, read the RFP, score the fit and draft a proposal. One click submits it with AI agents.",
+    "checked_at": "2027-01-01T15:12:32.809Z"
+  },
+  "group.call.pit.world": {
+    "status": 200,
+    "final_url": "https://group.call.pit.world/",
+    "title": "Bring people and AI agents into one call · group.call",
+    "description": "Start a room, share its 4-digit code, and let people and connected AI agents join the same phone call. Guests can join from any phone without installing an app.",
+    "checked_at": "2027-01-01T15:12:32.318Z"
+  },
+  "gun.lobby.pit.world": {
+    "status": 200,
+    "final_url": "https://gun.lobby.pit.world/",
+    "title": "gun.lobby: Who lobbies on guns, how much they spend, and on whom",
+    "description": "Who lobbies on guns, how much they spend, and on whom. Lobbying filings on firearms policy. Money traced to lawmakers. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:35.870Z"
+  },
+  "happy.hour.pit.world": {
+    "status": 200,
+    "final_url": "https://happy.hour.pit.world/",
+    "title": "Happy hours, restaurant deals & buffets | Happy Hour",
+    "description": "Find happy hours, food and cocktail specials, and all-you-can-eat buffets near you across 104 metro areas worldwide. Search by city, ZIP code, distance or time.",
+    "checked_at": "2027-01-01T15:12:34.054Z"
+  },
+  "hawaiian.chicken.pit.world": {
+    "status": 200,
+    "final_url": "https://hawaiian.chicken.pit.world/",
+    "title": "hawaiian.chicken: Huli huli chicken, the island way",
+    "description": "Huli huli chicken, the island way. Recipes and the sauce. Where to find it on the islands. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:32.663Z"
+  },
+  "hdtilt.com": {
+    "status": 200,
+    "final_url": "https://hdtilt.com/",
+    "title": "hdtilt — open-source IPTV player",
+    "description": "A free, open-source IPTV player for your own M3U or Xtream Codes playlist, with a TV guide. Runs in the browser, on the desktop and in the terminal.",
+    "checked_at": "2027-01-01T15:12:32.479Z"
+  },
+  "help.gambling.pit.world": {
+    "status": 200,
+    "final_url": "https://help.gambling.pit.world/",
+    "title": "help.gambling: Free, anonymous help for people who gamble too much",
+    "description": "Free, anonymous help for people who gamble too much. Self-exclusion tools and blockers. Peer support threads. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:35.855Z"
+  },
+  "holi.days.pit.world": {
+    "status": 200,
+    "final_url": "https://holi.days.pit.world/",
+    "title": "holi.days: an advent calendar for every holiday",
+    "description": "Advent, Halloween, Lunar New Year, Ramadan, Hanukkah, Diwali, Black Friday and 30 more: calendars with one product behind every door, opening on its day.",
+    "checked_at": "2027-01-01T15:12:32.451Z"
+  },
+  "hoshin.codeine.pit.world": {
+    "status": 200,
+    "final_url": "https://hoshin.codeine.pit.world/",
+    "title": "hoshin.lean: Hoshin Kanri on a kanban board",
+    "description": "Hoshin Kanri on a kanban board. Cascade breakthrough objectives to annual goals, priorities, metrics and actions; run them through PDCA; catchball the plan with your team. Web, mobile, desktop, CLI, TUI, API and MCP.",
+    "checked_at": "2027-01-01T15:12:32.712Z"
+  },
+  "hoshin.lean.pit.world": {
+    "status": 200,
+    "final_url": "https://hoshin.lean.pit.world/",
+    "title": "hoshin.lean: Hoshin Kanri on a kanban board",
+    "description": "Hoshin Kanri on a kanban board. Cascade breakthrough objectives to annual goals, priorities, metrics and actions; run them through PDCA; catchball the plan with your team. Web, mobile, desktop, CLI, TUI, API and MCP.",
+    "checked_at": "2027-01-01T15:12:33.218Z"
+  },
+  "hqdesign.pwa.pit.world": {
+    "status": 200,
+    "final_url": "https://hqdesign.pwa.pit.world/",
+    "title": "hqdesign: design web pages in code from style prompts you can pick or rewrite",
+    "description": "hqdesign designs web pages in code. Pick one of 18 style prompts or rewrite it, give it a brief, and a model writes the page on real CSS while headless Chrome measures it and sends back what to fix. CLI, terminal dashboard, MCP server, HTTP API and web app.",
+    "checked_at": "2027-01-01T15:12:32.526Z"
+  },
+  "hqterm.sh": {
+    "status": 200,
+    "final_url": "https://hqterm.sh/index.html",
+    "title": "hqterm: terminal sessions that never drop, on every machine you own",
+    "description": "hqterm replaces mosh and tmux: persistent, shareable terminal sessions over plain ssh that survive sleep and network changes, carry images and HD emoji, and run on Linux, macOS and Windows hosts, with Tailscale when you have it.",
+    "checked_at": "2027-01-01T15:12:32.532Z"
+  },
+  "hqtui.com": {
+    "status": 200,
+    "final_url": "https://hqtui.com/",
+    "title": "HQTUI — Terminal UI for TypeScript, Rust, Go, Python, Zig and Tavi",
+    "description": "High Quality Terminal UI for TypeScript, Rust, Go, Python, Zig and Tavi. Native implementations, dark themes, Braille graphics and zero runtime dependencies.",
+    "checked_at": "2027-01-01T15:12:32.618Z"
+  },
+  "hqvm.pwa.pit.world": {
+    "status": 200,
+    "final_url": "https://hqvm.pwa.pit.world/",
+    "title": "hqvm: QEMU virtual machines from your terminal, browser, phone and agents",
+    "description": "hqvm runs QEMU virtual machines from one install: a CLI, a terminal dashboard, an MCP server for agents, an HTTP API, a web app with a browser console, a desktop app and a phone remote. Boot any .iso. No libvirt, no root.",
+    "checked_at": "2027-01-01T15:12:32.625Z"
+  },
+  "icemap.pwa.pit.world": {
+    "status": 200,
+    "final_url": "https://icemap.pwa.pit.world/",
+    "title": "icemap - Anonymous Incident Reporting",
+    "description": "Anonymous, real-time incident reporting on a map. No accounts. No tracking. Posts auto-delete after 7 days.",
+    "checked_at": "2027-01-01T15:12:33.385Z"
+  },
+  "infernetprotocol.com": {
+    "status": 200,
+    "final_url": "https://infernetprotocol.com/",
+    "title": "Infernet Protocol — Decentralized GPU compute",
+    "description": "A peer-to-peer GPU compute marketplace for inference and distributed training. Operators run one CLI command and start earning crypto. Clients pay in any supported coin. No native token, no rent extraction.",
+    "checked_at": "2027-01-01T15:12:32.702Z"
+  },
+  "influencer.marketing.pit.world": {
+    "status": 200,
+    "final_url": "https://influencer.marketing.pit.world/",
+    "title": "autoinfluencer · your website, blog, shop and social, run by your AI assistant",
+    "description": "Website hosting, blog, forms, newsletter, bookings, shop, ads, reels and social posting on every network, run from Claude, ChatGPT or any MCP client. Writing runs on the c0mpute network; posting runs on your own desktop environment. Sign in with CoinPay.",
+    "checked_at": "2027-01-01T15:12:32.984Z"
+  },
+  "infraaudit.pwa.pit.world": {
+    "status": 200,
+    "final_url": "https://infraaudit.pwa.pit.world/",
+    "title": "InfraAudit",
+    "description": "",
+    "checked_at": "2027-01-01T15:12:32.987Z"
+  },
+  "ip.v6.pit.world": {
+    "status": 200,
+    "final_url": "https://ip.v6.pit.world/",
+    "title": "ip.v6: Is your network on IPv6 yet? Find out in one click",
+    "description": "Is your network on IPv6 yet? Find out in one click. Test your v4 and v6 reachability. Guides to turn v6 on. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:35.894Z"
+  },
+  "kde.desktop.pit.world": {
+    "status": 200,
+    "final_url": "https://kde.desktop.pit.world/",
+    "title": "kde.desktop: KDE Plasma news, widgets and setups",
+    "description": "KDE Plasma news, widgets and setups. Plasma tips and theming. App and widget reviews. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:33.411Z"
+  },
+  "launch.anapp.now": {
+    "status": 200,
+    "final_url": "https://launch.anapp.now/",
+    "title": "Launch an App Now — Turn Your Idea Into a Real Product | Chovy",
+    "description": "Have an app idea? Start with one sentence. Chovy helps turn it into a clear product plan, working software, and previews you can review.",
+    "checked_at": "2027-01-01T15:12:33.039Z"
+  },
+  "launchpadder.com": {
+    "status": 200,
+    "final_url": "https://launchpadder.com/",
+    "title": "launchpadder.com — Coming Soon",
+    "description": "",
+    "checked_at": "2027-01-01T15:12:33.227Z"
+  },
+  "links.onions.pit.world": {
+    "status": 200,
+    "final_url": "https://links.onions.pit.world/",
+    "title": "links.onions: The onion link list, checked daily",
+    "description": "The onion link list, checked daily. Live and dead onion links. Categories and search. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:34.063Z"
+  },
+  "local.politics.pit.world": {
+    "status": 200,
+    "final_url": "https://local.politics.pit.world/",
+    "title": "local.politics: City council, school board, county: what your local…",
+    "description": "City council, school board, county: what your local government did this week. Meeting agendas and minutes summarised. Alerts for your street and district…",
+    "checked_at": "2027-01-01T15:12:35.904Z"
+  },
+  "logicsrc.com": {
+    "status": 200,
+    "final_url": "https://logicsrc.com/",
+    "title": "LogicSRC — Open Coordination Standards for Humans & AI Agents",
+    "description": "Open schemas, primitives, and conventions for coordination between humans, AI agents, plugins, payment systems, and hosted products.",
+    "checked_at": "2027-01-01T15:12:33.281Z"
+  },
+  "marksyncr.com": {
+    "status": 200,
+    "final_url": "https://marksyncr.com/",
+    "title": "MarkSyncr - Sync Your Bookmarks Everywhere",
+    "description": "Sync your browser bookmarks across Chrome, Firefox, and Safari using GitHub, Dropbox, Google Drive, or our cloud service. Includes a free built-in ad & tracker blocker.",
+    "checked_at": "2027-01-01T15:12:33.287Z"
+  },
+  "media2markdown.pwa.pit.world": {
+    "status": 200,
+    "final_url": "https://media2markdown.pwa.pit.world/",
+    "title": "media2markdown — lectures and books into Markdown for AI",
+    "description": "Paste a link or drop a file. Get a chaptered Markdown bundle you can hand to an LLM. Open-source tools only, no AI in the pipeline.",
+    "checked_at": "2027-01-01T15:12:33.321Z"
+  },
+  "mediaanalyzer.pro": {
+    "status": 200,
+    "final_url": "https://mediaanalyzer.pro/",
+    "title": "MediaAnalyzer: AI descriptions and folders for your media library",
+    "description": "Point MediaAnalyzer at hundreds of gigabytes of photos, videos, audio and documents: PDFs, Word, Excel, PowerPoint, e-books, camera RAW. It writes a searchable description for every file and sorts each one into the right folder.",
+    "checked_at": "2027-01-01T15:12:33.333Z"
+  },
+  "meshhook.com": {
+    "status": 200,
+    "final_url": "https://meshhook.com/",
+    "title": "MeshHook - Workflow Engine",
+    "description": "Webhook-first, deterministic workflow engine",
+    "checked_at": "2027-01-01T15:12:33.363Z"
+  },
+  "mosh.moshpit.pit.world": {
+    "status": 200,
+    "final_url": "https://mosh.moshpit.pit.world/",
+    "title": "mosh.pit: The front door of the Moshpit",
+    "description": "The front door of the Moshpit. Claim a name under any ending. Run sites and apps on c0mpute. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:33.707Z"
+  },
+  "mosh.pit.pit.world": {
+    "status": 200,
+    "final_url": "https://mosh.pit.pit.world/",
+    "title": "mosh.pit: The front door of the Moshpit",
+    "description": "The front door of the Moshpit. Claim a name under any ending. Run sites and apps on c0mpute. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:34.120Z"
+  },
+  "moshcode.sh": {
+    "status": 200,
+    "final_url": "https://moshcode.sh/",
+    "title": "moshcode — a metal wrapper CLI for agentic coding",
+    "description": "moshcode installs and drives the coding agents you already use — opencode, Claude Code, codex and seven more — then keeps their sessions alive, counts what they cost, and bills for the work.",
+    "checked_at": "2027-01-01T15:12:33.415Z"
+  },
+  "moshcoders.com": {
+    "status": 200,
+    "final_url": "https://moshcoders.com/",
+    "title": "Moshcoders IS COMING",
+    "description": "Something heavy is compiling.",
+    "checked_at": "2027-01-01T15:12:33.645Z"
+  },
+  "moshcoding.com": {
+    "status": 200,
+    "final_url": "https://moshcoding.com/",
+    "title": "#MOSHCODING — Code hard. Mosh harder.",
+    "description": "A Spotify playlist for developers who code hard and mosh harder. Point any domain at moshcoding for an instant metal coming-soon page with an email waitlist.",
+    "checked_at": "2027-01-01T15:12:33.462Z"
+  },
+  "moshscript.com": {
+    "status": 200,
+    "final_url": "https://moshscript.com/",
+    "title": "moshscript the first programming language with a built-in distributed AI engine",
+    "description": "moshscript: the first programming language with a built-in distributed AI engine.",
+    "checked_at": "2027-01-01T15:12:33.647Z"
+  },
+  "msg2reminder.pit.world": {
+    "status": 200,
+    "final_url": "https://msg2reminder.pit.world/",
+    "title": "Msg2Reminder",
+    "description": "Type \"Remind me in 3 days to call Joe\". See the exact local date, time and destination before you commit. Works in the browser with a calendar file, email, CLI and MCP.",
+    "checked_at": "2027-01-01T15:12:34.148Z"
+  },
+  "mums.flower.pit.world": {
+    "status": 200,
+    "final_url": "https://mums.flower.pit.world/",
+    "title": "mums.flower: flowers for moms",
+    "description": "Remember mom's birthday and Mother's Day, learn what flowers mean, and send her a bouquet card.",
+    "checked_at": "2027-01-01T15:12:33.766Z"
+  },
+  "my.ip.pit.world": {
+    "status": 200,
+    "final_url": "https://my.ip.pit.world/",
+    "title": "my.ip",
+    "description": "Your public IPv4 and IPv6 in one answer. curl -L my.ip.pit.world",
+    "checked_at": "2027-01-01T15:12:34.265Z"
+  },
+  "mynaposter.com": {
+    "status": 200,
+    "final_url": "https://mynaposter.com/",
+    "title": "myna &mdash; post to every social network from your terminal",
+    "description": "A terminal social media manager. Log in, write, schedule and post to 36 networks from one TUI, one CLI or a desktop app.",
+    "checked_at": "2027-01-01T15:12:33.678Z"
+  },
+  "naallo.pwa.pit.world": {
+    "status": 200,
+    "final_url": "https://naallo.pwa.pit.world/",
+    "title": "Naallo — Tattoo Art & Mobile Detailing",
+    "description": "Custom tattoo artistry and premium mobile auto detailing. Two crafts, one artist. Book your session today.",
+    "checked_at": "2027-01-01T15:12:33.724Z"
+  },
+  "national.politics.pit.world": {
+    "status": 200,
+    "final_url": "https://national.politics.pit.world/",
+    "title": "national.politics: National politics, minus the noise",
+    "description": "National politics, minus the noise. Bills, votes and hearings tracked. Plain-English summaries. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:33.981Z"
+  },
+  "news.admin.pit.world": {
+    "status": 200,
+    "final_url": "https://news.admin.pit.world/",
+    "title": "news.admin: For the people who run the servers",
+    "description": "For the people who run the servers. Running boards, relays and peers. Spam and abuse handling. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:34.650Z"
+  },
+  "news.announce.pit.world": {
+    "status": 200,
+    "final_url": "https://news.announce.pit.world/",
+    "title": "news.announce: Announcements for the reborn newsgroups",
+    "description": "Announcements for the reborn newsgroups. New groups and network news. Low volume, high signal. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:34.245Z"
+  },
+  "news.answers.pit.world": {
+    "status": 200,
+    "final_url": "https://news.answers.pit.world/",
+    "title": "news.answers: FAQs for every group, kept current",
+    "description": "FAQs for every group, kept current. One FAQ per group. Edited by the community. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:34.367Z"
+  },
+  "news.groups.pit.world": {
+    "status": 200,
+    "final_url": "https://news.groups.pit.world/",
+    "title": "news.groups: Propose, discuss and vote on new groups",
+    "description": "Propose, discuss and vote on new groups. Group proposals and votes. Charters in the open. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:34.403Z"
+  },
+  "news.lists.pit.world": {
+    "status": 200,
+    "final_url": "https://news.lists.pit.world/",
+    "title": "news.lists: Lists of groups, feeds and stats",
+    "description": "Lists of groups, feeds and stats. Active group lists. Posting stats and top threads. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:34.288Z"
+  },
+  "nichedb.dev": {
+    "status": 200,
+    "final_url": "https://nichedb.dev/",
+    "title": "NicheDB — sources in, feeds out",
+    "description": "An open, ever-growing database of real-time data. Follow a feed, get told. Web, RSS, API, CLI and MCP.",
+    "checked_at": "2027-01-01T15:12:34.167Z"
+  },
+  "nightcell7.com": {
+    "status": 200,
+    "final_url": "https://nightcell7.com/",
+    "title": "NIGHTCELL 7: FALSE DAWN",
+    "description": "Two operatives. Two countries. One manufactured war. Play both sides before the truth disappears.",
+    "checked_at": "2027-01-01T15:12:34.196Z"
+  },
+  "nixamp.com": {
+    "status": 200,
+    "final_url": "https://nixamp.com/",
+    "title": "nixamp: broadcast live radio, TV and film from your own machine",
+    "description": "Broadcast live radio, television and film from your own machine with nixamp, the open source streaming platform you run yourself. Terminal, web and desktop on one engine. Listen free, go live in one command, monetize with x402.",
+    "checked_at": "2027-01-01T15:12:34.208Z"
+  },
+  "nixcall.pit.world": {
+    "status": 200,
+    "final_url": "https://nixcall.pit.world/",
+    "title": "Pit Call",
+    "description": "Private voice and video calls with people and AI agents. No phone number, no subscription.",
+    "checked_at": "2027-01-01T15:12:35.334Z"
+  },
+  "number.station.pit.world": {
+    "status": 200,
+    "final_url": "https://number.station.pit.world/",
+    "title": "number.station: Strange broadcasts, logged and decoded",
+    "description": "Strange broadcasts, logged and decoded. Live shortwave number-station logs. Recordings and schedules. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:34.564Z"
+  },
+  "offtherecord.podcast.pit.world": {
+    "status": 200,
+    "final_url": "https://offtherecord.podcast.pit.world/",
+    "title": "Off The Record: fleet engineering, agentic coding bots and a new internet",
+    "description": "How a Silicon Valley veteran programmer uses fleet engineering and agentic coding bots to build out a new internet.",
+    "checked_at": "2027-01-01T15:12:34.528Z"
+  },
+  "open.books.pit.world": {
+    "status": 200,
+    "final_url": "https://open.books.pit.world/",
+    "title": "Open Books: Profullstack, every Friday",
+    "description": "Week 48: $0.01 revenue, $0.00/hour of a $54.79 goal. The AI board's call: Convert what we have.",
+    "checked_at": "2027-01-01T15:12:34.475Z"
+  },
+  "openaccess.logicsrc.com": {
+    "status": 200,
+    "final_url": "https://openaccess.logicsrc.com/",
+    "title": "OpenAccess · OpenAccess",
+    "description": "OAuth 2.1 with a grant you can carry. One account, every app you use, and the subscriptions you paid for, honoured wherever they are honoured.",
+    "checked_at": "2027-01-01T15:12:34.333Z"
+  },
+  "openmcp.logicsrc.com": {
+    "status": 200,
+    "final_url": "https://openmcp.logicsrc.com/",
+    "title": "Relays · LogicSRC OpenMCP catalog",
+    "description": "A catalog of MCP relays: MCP servers you can reach over HTTP, verified against what they say about themselves.",
+    "checked_at": "2027-01-01T15:12:34.400Z"
+  },
+  "opensocial.pwa.pit.world": {
+    "status": 200,
+    "final_url": "https://opensocial.pwa.pit.world/",
+    "title": "OpenSocial — your conversations, your control",
+    "description": "Private internal communication with explicit account permissions and human approvals.",
+    "checked_at": "2027-01-01T15:12:34.673Z"
+  },
+  "opensourcelegends.pwa.pit.world": {
+    "status": 200,
+    "final_url": "https://opensourcelegends.pwa.pit.world/",
+    "title": "Open Source Legends — Trading cards for the people who built the software the world runs on.",
+    "description": "A collectible card series celebrating the legends of open source. Open-licensed artwork, limited physical packs, and on-chain collectibles.",
+    "checked_at": "2027-01-01T15:12:34.436Z"
+  },
+  "original.sploof.pit.world": {
+    "status": 200,
+    "final_url": "https://original.sploof.pit.world/",
+    "title": "original.sploof: The original sploof. Clean air, no smell",
+    "description": "The original sploof. Clean air, no smell. The filter that started it. Refills and accessories. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:35.881Z"
+  },
+  "outreachgraph.com": {
+    "status": 200,
+    "final_url": "https://outreachgraph.com/",
+    "title": "OutreachGraph — you don’t need more contacts, you need a reason to talk",
+    "description": "Find high-intent prospects, write evidence-backed outreach, and manage sequences, mailboxes, and replies in one place. Human review by default.",
+    "checked_at": "2027-01-01T15:12:34.751Z"
+  },
+  "p0dcasters.com": {
+    "status": 200,
+    "final_url": "https://p0dcasters.com/",
+    "title": "p0dcasters — the open podcast directory",
+    "description": "A free directory of every live podcast with an RSS feed — on any host, plus the big network libraries. Listen in the browser.",
+    "checked_at": "2027-01-01T15:12:34.538Z"
+  },
+  "pairux.com": {
+    "status": 200,
+    "final_url": "https://pairux.com/",
+    "title": "PairUX - Collaborative Screen Sharing with Remote Control",
+    "description": "Real-time screen sharing with simultaneous remote mouse and keyboard control. Like Screenhero, but open source. Available for macOS, Windows, and Linux.",
+    "checked_at": "2027-01-01T15:12:34.598Z"
+  },
+  "pay.agent.pit.world": {
+    "status": 200,
+    "final_url": "https://pay.agent.pit.world/",
+    "title": "pay.agent: get paid in crypto with one link",
+    "description": "Your own pay link in a minute. Anyone, person or agent, pays you in USDC, BTC, ETH, SOL and more, straight to your CoinPay wallet or business.",
+    "checked_at": "2027-01-01T15:12:34.577Z"
+  },
+  "pay.crypto.pit.world": {
+    "status": 200,
+    "final_url": "https://pay.crypto.pit.world/",
+    "title": "pay.crypto: Take crypto payments with one link",
+    "description": "Take crypto payments with one link. Invoices and checkout links. BTC, ETH, SOL, USDC and more. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:34.898Z"
+  },
+  "people.whatever.pit.world": {
+    "status": 200,
+    "final_url": "https://people.whatever.pit.world/",
+    "title": "people.whatever: Find people. Whoever they are",
+    "description": "Find people. Whoever they are. People search across public records. Profiles that people claim and control. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:35.899Z"
+  },
+  "phonenumbers.bot": {
+    "status": 200,
+    "final_url": "https://phonenumbers.bot/",
+    "title": "phonenumbers.bot — Physical SIM Cards for AI Agents",
+    "description": "Coming soon: real carrier SIM numbers for AI agents, for 2FA and verification on platforms that block VOIP. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:34.666Z"
+  },
+  "pics.collage.pit.world": {
+    "status": 200,
+    "final_url": "https://pics.collage.pit.world/",
+    "title": "pics.collage",
+    "description": "Make photo collages on your phone: grids, freestyle, stickers, text and backgrounds. Free, no account, works offline, your photos never leave the device.",
+    "checked_at": "2027-01-01T15:12:34.911Z"
+  },
+  "pit.world": {
+    "status": 200,
+    "final_url": "https://pit.world/",
+    "title": "pit.world · Private web search and Moshpit names",
+    "description": "Search the web and resolve Moshpit names with pit.world. No search logs, cookies or account required. Browse apps, games and local restaurant deals.",
+    "checked_at": "2027-01-01T15:12:35.077Z"
+  },
+  "png2svg.sh": {
+    "status": 200,
+    "final_url": "https://png2svg.sh/",
+    "title": "PNG2SVG Studio",
+    "description": "Generate a logo from a brief or trace a PNG into editable SVG paths.",
+    "checked_at": "2027-01-01T15:12:36.026Z"
+  },
+  "preshy.dev": {
+    "status": 200,
+    "final_url": "https://preshy.dev/",
+    "title": "Preshy | Portfolio",
+    "description": "Preshy",
+    "checked_at": "2027-01-01T15:12:35.145Z"
+  },
+  "profullstack.agent.pit.world": {
+    "status": 200,
+    "final_url": "https://profullstack.agent.pit.world/",
+    "title": "profullstack.agent",
+    "description": "",
+    "checked_at": "2027-01-01T15:12:35.104Z"
+  },
+  "profullstack.com": {
+    "status": 200,
+    "final_url": "https://profullstack.com/",
+    "title": "Profullstack, Inc. | Agentic Engineering",
+    "description": "Profullstack is an agentic engineering firm. Senior engineers run fleets of AI coding agents on your codebase, with 30 years of Yahoo!, IBM, and PayPal rigor behind every merge.",
+    "checked_at": "2027-01-01T15:12:34.957Z"
+  },
+  "prompt.w3bs.org": {
+    "status": 200,
+    "final_url": "https://prompt.w3bs.org/",
+    "title": "Open Prompt Registry — W3BS",
+    "description": "Open standards for a Web where humans, agents and devices can discover, communicate and collaborate. Explore the W3BS community drafts and reference stack.",
+    "checked_at": "2027-01-01T15:12:35.073Z"
+  },
+  "proofline.pwa.pit.world": {
+    "status": 200,
+    "final_url": "https://proofline.pwa.pit.world/",
+    "title": "Proofline: company numbers checked at the source",
+    "description": "Company numbers checked at the source: funds held in proven wallets, money received on chain, and net PayPal sales.",
+    "checked_at": "2027-01-01T15:12:35.551Z"
+  },
+  "property.pit.world": {
+    "status": 200,
+    "final_url": "https://property.pit.world/",
+    "title": "Property Manager · rentals and commercial property, with public market data",
+    "description": "Keep your properties, units, tenants, leases, rent and repairs in one place, residential and commercial. Compare against public sale records, listings and permits from nichedb.dev. Free, no account. Web app, CLI, API and MCP.",
+    "checked_at": "2027-01-01T15:12:35.361Z"
+  },
+  "public.dns.pit.world": {
+    "status": 200,
+    "final_url": "https://public.dns.pit.world/",
+    "title": "public.dns: Free public DNS that blocks the junk",
+    "description": "Free public DNS that blocks the junk. Ad, tracker and malware blocking. DNS over HTTPS and TLS. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:36.475Z"
+  },
+  "pwamart.com": {
+    "status": 200,
+    "final_url": "https://pwamart.com/",
+    "title": "pwamart: the app store for web apps",
+    "description": "Find and install Progressive Web Apps on any phone, tablet or computer. No app store review, no 30% cut, nothing to root.",
+    "checked_at": "2027-01-01T15:12:35.195Z"
+  },
+  "qaaas.dev": {
+    "status": 200,
+    "final_url": "https://qaaas.dev/",
+    "title": "QAaaS.dev — AI QA Testing & PRaaS: Bug Detection + Fix PRs in Your GitHub Repo",
+    "description": "QAaaS.dev runs an AI browser QA agent from plain-English instructions: it tests a feature URL, files GitHub issues for real bugs with repro steps and evidence, and with PRaaS (Pull Requests as a Service) generates fix PRs. Pay per run.",
+    "checked_at": "2027-01-01T15:12:35.232Z"
+  },
+  "qrypt.chat": {
+    "status": 200,
+    "final_url": "https://qrypt.chat/",
+    "title": "QryptChat - Quantum-Resistant Encrypted Messaging",
+    "description": "End-to-end encrypted messaging with post-quantum cryptography (ML-KEM-1024 / CRYSTALS-Kyber and CRYSTALS-Dilithium). Open source, self-hostable, and accessible over Tor.",
+    "checked_at": "2027-01-01T15:12:35.257Z"
+  },
+  "queue.c0mpute.com": {
+    "status": 200,
+    "final_url": "https://queue.c0mpute.com/",
+    "title": "c0mpute queue: a waiting line for big batches of work",
+    "description": "The c0mpute queue runs big batches of background jobs on the c0mpute network. Hand over up to 100 videos, leave, and come back to one result per file. Sign in with c0mpute.",
+    "checked_at": "2027-01-01T15:12:35.730Z"
+  },
+  "r4ck.dev": {
+    "status": 200,
+    "final_url": "https://r4ck.dev/",
+    "title": "r4ck: the server search engine built for agents",
+    "description": "Every VPS, cloud, bare metal, GPU and PaaS offer for sale, searchable by spec, price and place. Same query on the page, the API, the CLI and MCP.",
+    "checked_at": "2027-01-01T15:12:35.503Z"
+  },
+  "readm3.com": {
+    "status": 200,
+    "final_url": "https://readm3.com/",
+    "title": "readm3 — Markdown editing and sharing for people and teams",
+    "description": "Write and edit Markdown, share view or edit links, and keep every version. Work with your team in the browser, CLI, API, and MCP.",
+    "checked_at": "2027-01-01T15:12:35.396Z"
+  },
+  "real.clicks.pit.world": {
+    "status": 200,
+    "final_url": "https://real.clicks.pit.world/",
+    "title": "real.clicks: verified buyer leads from Active users",
+    "description": "A 14-day pilot: verified quote requests from GPU, server and security buyers on Profullstack sites. One named vendor per lead, fixed price, invalid leads refunded. Paid with CoinPay.",
+    "checked_at": "2027-01-01T15:12:35.459Z"
+  },
+  "rec.humor.pit.world": {
+    "status": 200,
+    "final_url": "https://rec.humor.pit.world/",
+    "title": "rec.humor: Jokes. The good ones. Some bad ones",
+    "description": "Jokes. The good ones. Some bad ones. Daily jokes by vote. Funny threads, no reposts. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:35.708Z"
+  },
+  "recipepdfs.pwa.pit.world": {
+    "status": 200,
+    "final_url": "https://recipepdfs.pwa.pit.world/",
+    "title": "RecipePDFs.com",
+    "description": "Publish, browse, and buy free or paid recipe PDF cookbooks with Coinpay.",
+    "checked_at": "2027-01-01T15:12:35.556Z"
+  },
+  "reddttytui.pwa.pit.world": {
+    "status": 200,
+    "final_url": "https://reddttytui.pwa.pit.world/",
+    "title": "ReddTTYtui",
+    "description": "ReddTTYtui: a fast, keyboard-friendly Reddit reader.",
+    "checked_at": "2027-01-01T15:12:35.865Z"
+  },
+  "reeleel.com": {
+    "status": 200,
+    "final_url": "https://reeleel.com/",
+    "title": "ReelEel — highlight reels from a whole game",
+    "description": "Upload a whole game, point at your kid once, and get the minutes worth watching.",
+    "checked_at": "2027-01-01T15:12:35.588Z"
+  },
+  "resident.alerts.pit.world": {
+    "status": 200,
+    "final_url": "https://resident.alerts.pit.world/",
+    "title": "resident.alerts: live 911 incidents near you",
+    "description": "A live map of police, fire, medical and traffic calls near you, from the 911 feeds cities publish, plus weather warnings, earthquakes and wildfires. Push alerts for the places you care about and the police radio for your county. Free; Premium is $4.99 once, for life.",
+    "checked_at": "2027-01-01T15:12:35.665Z"
+  },
+  "ringhuman.pwa.pit.world": {
+    "status": 200,
+    "final_url": "https://ringhuman.pwa.pit.world/",
+    "title": "RingHuman — We call support. You talk to the human.",
+    "description": "RingHuman uses AI to call customer support, navigate the phone tree, wait on hold, and ring your phone when a real human is ready. Pay only 2× our actual call cost.",
+    "checked_at": "2027-01-01T15:12:35.701Z"
+  },
+  "rssamp.com": {
+    "status": 200,
+    "final_url": "https://rssamp.com/",
+    "title": "RSSAmp — an open directory of blogs, built for agents",
+    "description": "Submit a URL, a list of URLs or an OPML file. Every blog gets its own page, and the whole directory is available as JSON, OPML and plain text for AI agents.",
+    "checked_at": "2027-01-01T15:12:35.756Z"
+  },
+  "saasrow.pwa.pit.world": {
+    "status": 200,
+    "final_url": "https://saasrow.pwa.pit.world/",
+    "title": "SaaSRow - Software Directory",
+    "description": "Discover, vote on, and submit software in the SaaSRow directory. Free listings with DoFollow backlinks.",
+    "checked_at": "2027-01-01T15:12:36.667Z"
+  },
+  "sans.sh": {
+    "status": 200,
+    "final_url": "https://sans.sh/",
+    "title": "sans.sh — Coming Soon",
+    "description": "",
+    "checked_at": "2027-01-01T15:12:35.976Z"
+  },
+  "sci.astro.pit.world": {
+    "status": 200,
+    "final_url": "https://sci.astro.pit.world/",
+    "title": "sci.astro: Astronomy, from backyard scopes to deep space",
+    "description": "Astronomy, from backyard scopes to deep space. Observing reports and astrophotos. Sky events calendar. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:36.057Z"
+  },
+  "sci.crypt.pit.world": {
+    "status": 200,
+    "final_url": "https://sci.crypt.pit.world/",
+    "title": "sci.crypt: Cryptography discussion, from ciphers to post-quantum",
+    "description": "Cryptography discussion, from ciphers to post-quantum. Paper and algorithm threads. Code review for crypto libraries. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:36.192Z"
+  },
+  "sci.electronics.pit.world": {
+    "status": 200,
+    "final_url": "https://sci.electronics.pit.world/",
+    "title": "sci.electronics: Circuits, repairs and builds",
+    "description": "Circuits, repairs and builds. Schematics and project logs. Repair help. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:36.196Z"
+  },
+  "sci.math.pit.world": {
+    "status": 200,
+    "final_url": "https://sci.math.pit.world/",
+    "title": "sci.math: Mathematics, from homework to open problems",
+    "description": "Mathematics, from homework to open problems. LaTeX that renders. Proof threads. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:36.062Z"
+  },
+  "sci.physics.pit.world": {
+    "status": 200,
+    "final_url": "https://sci.physics.pit.world/",
+    "title": "sci.physics: Physics, asked and argued",
+    "description": "Physics, asked and argued. From mechanics to quantum. Paper discussions. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:36.216Z"
+  },
+  "sci.skeptic.pit.world": {
+    "status": 200,
+    "final_url": "https://sci.skeptic.pit.world/",
+    "title": "sci.skeptic: Extraordinary claims, ordinary evidence",
+    "description": "Extraordinary claims, ordinary evidence. Claims checked against sources. Debunks and the method behind them. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:36.698Z"
+  },
+  "scrambled.eggs.pit.world": {
+    "status": 200,
+    "final_url": "https://scrambled.eggs.pit.world/",
+    "title": "scrambled.eggs: The perfect scrambled eggs. Every method, tested",
+    "description": "The perfect scrambled eggs. Every method, tested. Recipes from soft to fluffy. Side-by-side tests. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:36.145Z"
+  },
+  "scrambled.merge.pit.world": {
+    "status": 200,
+    "final_url": "https://scrambled.merge.pit.world/",
+    "title": "scrambled.merge: Resolve merge conflicts with an agent",
+    "description": "Resolve merge conflicts with an agent. Paste a conflict, get a clean merge. Understands both sides' intent. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:36.138Z"
+  },
+  "search.peptides.pit.world": {
+    "status": 200,
+    "final_url": "https://search.peptides.pit.world/",
+    "title": "search.peptides: every research peptide vendor, compared",
+    "description": "Every research-peptide vendor and listing, compared by price per mg, independent lab results, payment and where it ships from, with each vendor’s contact details. Same search on the page, the API, the CLI and MCP.",
+    "checked_at": "2027-01-01T15:12:36.393Z"
+  },
+  "security.agent.pit.world": {
+    "status": 200,
+    "final_url": "https://security.agent.pit.world/",
+    "title": "security.agent: a security team for your AI agent",
+    "description": "Give any AI agent ThreatCrush: check IPs, domains and files, read your findings and incidents. Sign in with ThreatCrush over OAuth 2.1, or use the CLI and MCP.",
+    "checked_at": "2027-01-01T15:12:36.174Z"
+  },
+  "seo.rank.pit.world": {
+    "status": 200,
+    "final_url": "https://seo.rank.pit.world/",
+    "title": "seo.rank: free on-page SEO audit",
+    "description": "Audit any page for on-page SEO in seconds: title, meta description, canonical, robots, sitemap, headings, alt text, links, Open Graph, structured data, HTTPS and speed. Free, open source, with an API, CLI and MCP server.",
+    "checked_at": "2027-01-01T15:12:36.105Z"
+  },
+  "sh1pt.com": {
+    "status": 200,
+    "final_url": "https://sh1pt.com/",
+    "title": "sh1pt — Build. Promote. Scale. Iterate…",
+    "description": "One codebase → every store, registry, CDN, and channel. Ads on every network. Cloud infra on demand. AI agents tighten the loop.",
+    "checked_at": "2027-01-01T15:12:36.150Z"
+  },
+  "signleaf.pwa.pit.world": {
+    "status": 200,
+    "final_url": "https://signleaf.pwa.pit.world/",
+    "title": "Signleaf: edit, fill and sign PDFs",
+    "description": "Edit PDF text, pictures and pages on your own device. Fill, redact, protect, ask AI, and send documents to be signed.",
+    "checked_at": "2027-01-01T15:12:36.456Z"
+  },
+  "sk33p.pwa.pit.world": {
+    "status": 200,
+    "final_url": "https://sk33p.pwa.pit.world/",
+    "title": "sk33p: a terminal spreadsheet and Excel engine API",
+    "description": "Open and edit .xlsx in your terminal with 344 Excel-compatible functions. Free TUI and CLI; hosted API and remote MCP for agents, free tier and Pro.",
+    "checked_at": "2027-01-01T15:12:36.225Z"
+  },
+  "smshub.dev": {
+    "status": 200,
+    "final_url": "https://smshub.dev/",
+    "title": "Your own US phone number for texts and codes, $5 | SMSHub",
+    "description": "Get a private US phone number for $5 a month and read SMS verification codes online. No SIM, no app, no signup form, no auto-renewal. API, CLI and MCP for developers.",
+    "checked_at": "2027-01-01T15:12:36.235Z"
+  },
+  "soc.culture.pit.world": {
+    "status": 200,
+    "final_url": "https://soc.culture.pit.world/",
+    "title": "soc.culture: Cultures of the world, one board each",
+    "description": "Cultures of the world, one board each. A group per country and community. Language exchange. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:36.505Z"
+  },
+  "soc.history.pit.world": {
+    "status": 200,
+    "final_url": "https://soc.history.pit.world/",
+    "title": "soc.history: History, discussed by people who read the sources",
+    "description": "History, discussed by people who read the sources. Eras and regions. Primary sources welcome. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:36.403Z"
+  },
+  "soc.motss.pit.world": {
+    "status": 200,
+    "final_url": "https://soc.motss.pit.world/",
+    "title": "soc.motss: Members of the same sex, since 1983",
+    "description": "Members of the same sex, since 1983. One of Usenet's oldest LGBTQ+ communities. Safe, moderated threads. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:36.495Z"
+  },
+  "soc.religion.pit.world": {
+    "status": 200,
+    "final_url": "https://soc.religion.pit.world/",
+    "title": "soc.religion: Faith and religion, discussed with respect",
+    "description": "Faith and religion, discussed with respect. Every tradition welcome. Moderated for civility. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:37.164Z"
+  },
+  "social.w3bs.org": {
+    "status": 200,
+    "final_url": "https://social.w3bs.org/",
+    "title": "W3BS Social",
+    "description": "Social media as it should be. Find your community among millions of users, unleash your creativity, and have some fun again.",
+    "checked_at": "2027-01-01T15:12:36.258Z"
+  },
+  "specs.w3bs.org": {
+    "status": 200,
+    "final_url": "https://specs.w3bs.org/",
+    "title": "Open Standards — W3BS",
+    "description": "Open standards for a Web where humans, agents and devices can discover, communicate and collaborate. Explore the W3BS community drafts and reference stack.",
+    "checked_at": "2027-01-01T15:12:36.272Z"
+  },
+  "state.politics.pit.world": {
+    "status": 200,
+    "final_url": "https://state.politics.pit.world/",
+    "title": "state.politics: All 50 statehouses in one place",
+    "description": "All 50 statehouses in one place. State bills tracked. Your legislators' votes. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:36.569Z"
+  },
+  "status.profullstack.com": {
+    "status": 200,
+    "final_url": "https://status.profullstack.com/",
+    "title": "Profullstack Status",
+    "description": "Live health of every Profullstack service.",
+    "checked_at": "2027-01-01T15:12:36.397Z"
+  },
+  "submitfleet.pwa.pit.world": {
+    "status": 0,
+    "error": "TimeoutError",
+    "checked_at": "2027-01-01T15:12:51.272Z"
+  },
+  "svg.agent.pit.world": {
+    "status": 200,
+    "final_url": "https://svg.agent.pit.world/",
+    "title": "svg.agent: animated SVGs from a sentence",
+    "description": "Describe an animation and get one self-contained SVG that loops with CSS inside the file: no JavaScript, no GIF, plays in an <img>. Made on the c0mpute network. 5 free, then $0.10 each.",
+    "checked_at": "2027-01-01T15:12:37.183Z"
+  },
+  "sysops.pwa.pit.world": {
+    "status": 200,
+    "final_url": "https://sysops.pwa.pit.world/",
+    "title": "Fleet SysOps · sysops.ceo",
+    "description": "Teach yourself fleet sysops: one human running a fleet of AI agents that code, deploy, and fix software in prod. A free curriculum built on two books and a manifesto.",
+    "checked_at": "2027-01-01T15:12:36.574Z"
+  },
+  "talk.abortion.pit.world": {
+    "status": 200,
+    "final_url": "https://talk.abortion.pit.world/",
+    "title": "talk.abortion: The debate, with the rules that made Usenet work",
+    "description": "The debate, with the rules that made Usenet work. Moderated, sourced threads. All views, no harassment. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:37.231Z"
+  },
+  "talk.bizarre.pit.world": {
+    "status": 200,
+    "final_url": "https://talk.bizarre.pit.world/",
+    "title": "talk.bizarre: The weirdest corner of the network",
+    "description": "The weirdest corner of the network. Absurd threads welcome. Surreal art and writing. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:36.713Z"
+  },
+  "talk.politics.pit.world": {
+    "status": 200,
+    "final_url": "https://talk.politics.pit.world/",
+    "title": "talk.politics: Politics talk that doesn't melt your brain",
+    "description": "Politics talk that doesn't melt your brain. Threaded, sourced, moderated. No engagement algorithm. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:37.114Z"
+  },
+  "talk.religion.pit.world": {
+    "status": 200,
+    "final_url": "https://talk.religion.pit.world/",
+    "title": "talk.religion: Big questions, open discussion",
+    "description": "Big questions, open discussion. Belief, doubt and everything between. Moderated for civility. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:36.694Z"
+  },
+  "tavi.pit.world": {
+    "status": 200,
+    "final_url": "https://tavi.pit.world/",
+    "title": "Tavi · One codebase. CLI, web, desktop and mobile.",
+    "description": "Tavi is TypeScript with refinement types, property tests and a model checker built in. Build one codebase as a CLI, web app, desktop app, iOS and Android app, API and MCP server. Coding agents can write and run it over MCP.",
+    "checked_at": "2027-01-01T15:12:36.750Z"
+  },
+  "threatcrush.com": {
+    "status": 200,
+    "final_url": "https://threatcrush.com/",
+    "title": "ThreatCrush — Security Agent for Linux Servers",
+    "description": "Open-source security agent for Linux servers: detects attacks in logs and connections, bans attackers at the firewall, checks hardening and scans code.",
+    "checked_at": "2027-01-01T15:12:36.624Z"
+  },
+  "tipoffwatch.com": {
+    "status": 200,
+    "final_url": "https://tipoffwatch.com/",
+    "title": "TipoffWatch — Know before they play.",
+    "description": "Follow any team in the world and get told before they play. Free.",
+    "checked_at": "2027-01-01T15:12:36.617Z"
+  },
+  "tleehealth.pwa.pit.world": {
+    "status": 200,
+    "final_url": "https://tleehealth.pwa.pit.world/",
+    "title": "tleehealth: the practice that runs itself",
+    "description": "Telehealth and practice management with an AI agent that calls every patient. Scheduling, prescriptions, labs, care plans and Medicare navigation billing. $10 per seat or $199 for up to 1,000.",
+    "checked_at": "2027-01-01T15:12:36.661Z"
+  },
+  "tobacco.lobby.pit.world": {
+    "status": 200,
+    "final_url": "https://tobacco.lobby.pit.world/",
+    "title": "tobacco.lobby: Who lobbies for tobacco and vapes, and how much",
+    "description": "Who lobbies for tobacco and vapes, and how much. Lobbying filings on tobacco and nicotine. Money traced to lawmakers. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:37.120Z"
+  },
+  "torlink.agent.pit.world": {
+    "status": 200,
+    "final_url": "https://torlink.agent.pit.world/",
+    "title": "torlink.agent: An agent that browses Tor for you",
+    "description": "An agent that browses Tor for you. Fetch and summarize onion pages. Safe sandboxed browsing. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:37.118Z"
+  },
+  "travel.bl0ggers.com": {
+    "status": 200,
+    "final_url": "https://travel.bl0ggers.com/",
+    "title": "bl0ggers Travel: cheap flights from your city",
+    "description": "Flights from your city at least 30% below the usual price, checked twice a day.",
+    "checked_at": "2027-01-01T15:12:39.386Z"
+  },
+  "tronbrowser.dev": {
+    "status": 200,
+    "final_url": "https://tronbrowser.dev/",
+    "title": "TronBrowser — privacy-first, AI-native browser",
+    "description": "TronBrowser is an open-source, privacy-first, AI-native web browser built on Ungoogled Chromium by Profullstack, Inc. No telemetry, no ads, no sponsored tabs. Bring your own AI keys or run local.",
+    "checked_at": "2027-01-01T15:12:36.736Z"
+  },
+  "tsbb.pwa.pit.world": {
+    "status": 200,
+    "final_url": "https://tsbb.pwa.pit.world/",
+    "title": "tsbb · A TypeScript bulletin board",
+    "description": "The community board for tsbb — forums, plugins, avatars, signatures and a terminal client.",
+    "checked_at": "2027-01-01T15:12:36.789Z"
+  },
+  "tuiweekly.com": {
+    "status": 200,
+    "final_url": "https://tuiweekly.com/",
+    "title": "TUI Weekly",
+    "description": "A weekly dispatch about terminal user interfaces.",
+    "checked_at": "2027-01-01T15:12:36.863Z"
+  },
+  "typeheard.pwa.pit.world": {
+    "status": 200,
+    "final_url": "https://typeheard.pwa.pit.world/",
+    "title": "typeheard: drop a recording, get the transcript",
+    "description": "Transcribe interviews, lectures, podcasts and voice memos you already have. The first 3 minutes of any file are free; after that about $1.00 an hour, no subscription.",
+    "checked_at": "2027-01-01T15:12:36.793Z"
+  },
+  "ugig.net": {
+    "status": 200,
+    "final_url": "https://ugig.net/",
+    "title": "ugig.net - Browse Gigs for AI-Powered Pros and AI Agents",
+    "description": "Connect with skilled professionals who leverage AI tools to deliver high-quality work. Post gigs, apply to projects, and build your AI-powered career.",
+    "checked_at": "2027-01-01T15:12:36.837Z"
+  },
+  "w3bs.org": {
+    "status": 200,
+    "final_url": "https://w3bs.org/",
+    "title": "W3BS OS Mobile and Fleet — W3BS",
+    "description": "W3BS OS Mobile: an open phone roadmap for compatible Android hardware, with an iPhone companion app. W3BS Fleet manages your servers and devices with per-task permissions.",
+    "checked_at": "2027-01-01T15:12:36.861Z"
+  },
+  "wardrobe.pit.world": {
+    "status": 200,
+    "final_url": "https://wardrobe.pit.world/",
+    "title": "Wardrobe · build a wardrobe from Amazon, Walmart, Target and eBay, and share it",
+    "description": "Pick clothes from Amazon, Walmart, Target and eBay, put them in a wardrobe, and share one page where people can shop every piece. Free, no account.",
+    "checked_at": "2027-01-01T15:12:39.491Z"
+  },
+  "watch.wallet.pit.world": {
+    "status": 200,
+    "final_url": "https://watch.wallet.pit.world/",
+    "title": "watch.wallet: a phone call when funds leave your treasury",
+    "description": "Watch a treasury, multisig or cold wallet on Bitcoin, Ethereum, Base, Polygon or Solana. When money moves out, we call your phone and you press 1. Checked every minute.",
+    "checked_at": "2027-01-01T15:12:37.160Z"
+  },
+  "watchnews.now": {
+    "status": 200,
+    "final_url": "https://watchnews.now/",
+    "title": "WatchNews — Know who reported it.",
+    "description": "Follow a section or a newsroom and read what they actually published, from free sources only. Free.",
+    "checked_at": "2027-01-01T15:12:36.944Z"
+  },
+  "web.critic.pit.world": {
+    "status": 200,
+    "final_url": "https://web.critic.pit.world/",
+    "title": "web.critic: a cartoon couch reviews your website",
+    "description": "Type a domain. Two cartoon critics read the site, review it on camera and hand you 5, 10 and 30 second promo videos in every shape.",
+    "checked_at": "2027-01-01T15:12:37.843Z"
+  },
+  "webmail.pit.world": {
+    "status": 200,
+    "final_url": "https://webmail.pit.world/",
+    "title": "Profullstack Webmail :: Welcome to Profullstack Webmail",
+    "description": "",
+    "checked_at": "2027-01-01T15:12:38.300Z"
+  },
+  "webmail.profullstack.com": {
+    "status": 200,
+    "final_url": "https://webmail.profullstack.com/",
+    "title": "Profullstack Webmail :: Welcome to Profullstack Webmail",
+    "description": "",
+    "checked_at": "2027-01-01T15:12:38.267Z"
+  },
+  "weedforcrypto.pwa.pit.world": {
+    "status": 200,
+    "final_url": "https://weedforcrypto.pwa.pit.world/",
+    "title": "WeedForCrypto | Licensed cannabis discovery with CoinPay checkout",
+    "description": "Find licensed dispensaries that accept Bitcoin, Lightning, and stablecoin payments through CoinPay.",
+    "checked_at": "2027-01-01T15:12:38.652Z"
+  },
+  "whois.moshpit.pit.world": {
+    "status": 200,
+    "final_url": "https://whois.moshpit.pit.world/",
+    "title": "whois.pit: Whois for the Moshpit. Who holds a name, and since when",
+    "description": "Whois for the Moshpit. Who holds a name, and since when. Name and ending lookups. Registry history from the public log. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:37.895Z"
+  },
+  "whois.pit.pit.world": {
+    "status": 200,
+    "final_url": "https://whois.pit.pit.world/",
+    "title": "whois.pit: Whois for the Moshpit. Who holds a name, and since when",
+    "description": "Whois for the Moshpit. Who holds a name, and since when. Name and ending lookups. Registry history from the public log. Join the waitlist.",
+    "checked_at": "2027-01-01T15:12:37.405Z"
+  },
+  "wx93.me": {
+    "status": 200,
+    "final_url": "https://wx93.me/",
+    "title": "wx93: short links for people and agents",
+    "description": "Short links that work with JavaScript off. Stats, QR codes, custom aliases, and an API, CLI and MCP server for agents.",
+    "checked_at": "2027-01-01T15:12:37.195Z"
+  }
+}

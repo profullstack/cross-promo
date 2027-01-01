@@ -4,7 +4,10 @@
 // redeploy. The copy bundled with the install is the fallback: a mail send never
 // waits on, or fails because of, the CDN.
 
-import bundledCatalog from './catalog.js';
+import catalogSrc from './catalog.js';
+import network from './network.js';
+
+const bundledCatalog = { ...catalogSrc, network };
 
 export const CATALOG_URL = 'https://cdn.jsdelivr.net/npm/@profullstack/cross-promo@latest/catalog.json';
 const DEFAULT_TTL_MS = 30 * 60 * 1000;
@@ -106,6 +109,40 @@ function withUtm(href, site, campaign) {
   }
 }
 
+/** Whole days since 1970-01-01 UTC for a Date, a 'YYYY-MM-DD' string, or true (today, UTC). */
+export function dayNumber(day, now = Date.now()) {
+  if (day instanceof Date) return Math.floor(day.getTime() / 86400000);
+  if (typeof day === 'string' && /^\d{4}-\d{2}-\d{2}/.test(day)) return Math.floor(Date.parse(`${day.slice(0, 10)}T00:00:00Z`) / 86400000);
+  if (typeof day === 'number' && Number.isFinite(day)) return Math.floor(day);
+  return Math.floor(now / 86400000);
+}
+
+/**
+ * The rotation: a window of `limit` sites from the whole network (every
+ * Profullstack site that answered 200 at build time), moving by `limit` each
+ * day, so consecutive issues never repeat and every site comes round once per
+ * ceil(n / limit) days. Deterministic: the same day gives the same sites.
+ */
+export function rotation(opts = {}) {
+  const catalog = valid(opts.catalog) ? opts.catalog : bundledCatalog;
+  const site = hostOf(opts.site);
+  const exclude = (opts.exclude ?? []).map(hostOf);
+  const list = (Array.isArray(catalog.network) && catalog.network.length ? catalog.network : bundledCatalog.network ?? []).filter(
+    (p) => p && p.id && !sameProperty(p.id, site, p) && !exclude.some((x) => sameProperty(p.id, x, p)),
+  );
+  const limit = Math.min(opts.limit ?? DEFAULT_LIMIT, list.length);
+  if (!limit) return [];
+  const start = (((dayNumber(opts.rotate) * limit) % list.length) + list.length) % list.length;
+  const campaign = opts.campaign ?? 'cross-promo';
+  const out = [];
+  for (let k = 0; k < limit; k++) {
+    const p = list[(start + k) % list.length];
+    const href = p.href ?? `https://${p.id}`;
+    out.push({ id: p.id, name: p.name ?? p.id, pitch: p.pitch ?? '', href: opts.utm === false ? href : withUtm(href, site, campaign) });
+  }
+  return out;
+}
+
 /**
  * The properties to show, most relevant first.
  * @param {{ audience?: string|string[], site?: string, limit?: number, seed?: string, pin?: number, utm?: boolean, campaign?: string, exclude?: string[], catalog?: object }} opts
@@ -114,6 +151,7 @@ function withUtm(href, site, campaign) {
  *  - seed: e.g. the recipient's email; rotates everything after the first `pin` (default 2).
  */
 export function pick(opts = {}) {
+  if (opts.rotate) return rotation(opts);
   const catalog = valid(opts.catalog) ? opts.catalog : bundledCatalog;
   const site = hostOf(opts.site);
   const exclude = (opts.exclude ?? []).map(hostOf);
@@ -154,13 +192,13 @@ const escapeMd = (s) => String(s).replace(/([\\[\]()*_`])/g, '\\$1');
 /** Plain-text block. */
 export function renderText(items, title) {
   if (!items.length) return '';
-  return [`${title}:`, ...items.map((i) => `- ${i.name}: ${i.pitch}\n  ${i.href}`)].join('\n');
+  return [`${title}:`, ...items.map((i) => `- ${i.name}${i.pitch ? `: ${i.pitch}` : ''}\n  ${i.href}`)].join('\n');
 }
 
 /** Markdown block (for templates that render Markdown to HTML). */
 export function renderMarkdown(items, title) {
   if (!items.length) return '';
-  return [`### ${escapeMd(title)}`, items.map((i) => `- [${escapeMd(i.name)}](${i.href}): ${escapeMd(i.pitch)}`).join('\n')].join('\n\n');
+  return [`### ${escapeMd(title)}`, items.map((i) => `- [${escapeMd(i.name)}](${i.href})${i.pitch ? `: ${escapeMd(i.pitch)}` : ''}`).join('\n')].join('\n\n');
 }
 
 /**
@@ -172,7 +210,7 @@ export function renderHtml(items, title, theme = {}) {
   if (!items.length) return '';
   const t = { accent: '#2563eb', text: 'inherit', muted: '#6b7280', bg: 'transparent', border: '#d1d5db', heading: 'inherit', ...theme };
   const li = (i) =>
-    `<li style="margin:0 0 8px;"><a href="${escapeHtml(i.href)}" style="color:${t.accent};font-weight:600;text-decoration:none;">${escapeHtml(i.name)}</a>: ${escapeHtml(i.pitch)}</li>`;
+    `<li style="margin:0 0 8px;"><a href="${escapeHtml(i.href)}" style="color:${t.accent};font-weight:600;text-decoration:none;">${escapeHtml(i.name)}</a>${i.pitch ? `: ${escapeHtml(i.pitch)}` : ''}</li>`;
   return (
     `<div style="margin-top:24px;padding:16px 20px;border:1px solid ${t.border};border-radius:10px;background:${t.bg};color:${t.text};font-size:14px;line-height:1.5;">` +
     `<p style="margin:0 0 8px;font-weight:700;color:${t.heading};">${escapeHtml(title)}</p>` +
