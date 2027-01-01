@@ -90,3 +90,38 @@ test('catalog.json matches src/catalog.js', () => {
   const { version, ...rest } = json;
   assert.deepEqual(rest, JSON.parse(JSON.stringify(bundled)));
 });
+
+test('rotate walks the whole network, a new window each day, never the sender', async () => {
+  const { rotation, dayNumber } = await import('../src/index.js');
+  const n = bundled.network.length;
+  assert.ok(n > 100, `network has ${n}`);
+  const a = pick({ site: 'bl0ggers.com', rotate: '2027-01-02', limit: 5 }).map((i) => i.id);
+  const a2 = pick({ site: 'bl0ggers.com', rotate: '2027-01-02', limit: 5 }).map((i) => i.id);
+  const b = pick({ site: 'bl0ggers.com', rotate: '2027-01-03', limit: 5 }).map((i) => i.id);
+  assert.equal(a.length, 5);
+  assert.deepEqual(a, a2);
+  assert.ok(!a.some((id) => b.includes(id)), `${a} / ${b}`);
+  const seen = new Set();
+  const days = Math.ceil(n / 5) + 1;
+  const d0 = dayNumber('2027-01-01');
+  for (let d = 0; d < days; d++) for (const it of rotation({ site: 'bl0ggers.com', rotate: d0 + d, limit: 5 })) seen.add(it.id);
+  assert.ok(seen.size >= n - 1, `${seen.size} of ${n}`);
+  assert.ok(!seen.has('bl0ggers.com'));
+});
+
+test('rotate links carry utm tags and render without a pitch', () => {
+  const items = pick({ site: 'bl0ggers.com', rotate: '2027-01-02', limit: 3 });
+  for (const it of items) assert.equal(new URL(it.href).searchParams.get('utm_source'), 'bl0ggers.com');
+  const html = renderHtml([{ id: 'x', name: 'X', pitch: '', href: 'https://x' }], 'T');
+  assert.ok(!html.includes('</a>:'));
+});
+
+test('network entries are live sites with no em dashes and no retired apps', () => {
+  for (const p of bundled.network) {
+    assert.ok(p.id && p.name && p.href.startsWith('https://'), JSON.stringify(p));
+    assert.ok(!/[\u2014]/.test(p.name + p.pitch), p.id);
+  }
+  const ids = bundled.network.map((p) => p.id);
+  for (const gone of ['submitfleet.pwa.pit.world', 'agenticjobs.pwa.pit.world', 'c0upons.pwa.pit.world', 'typeheard.pwa.pit.world']) assert.ok(!ids.includes(gone));
+  assert.equal(new Set(ids).size, ids.length);
+});

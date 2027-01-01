@@ -28,6 +28,25 @@ to match a branded template. Links carry `utm_source=<site>&utm_medium=email&utm
 
 Deno / Supabase edge functions: `import { promoBlock } from 'npm:@profullstack/cross-promo@0'`.
 
+## Rotating through the whole network (newsletters)
+
+A newsletter that goes out every day should not show the same four links every day.
+Pass `rotate` and the block walks the whole network instead of the audience list:
+
+```js
+const promo = await promoBlock({ site: 'bl0ggers.com', audience: 'developers', rotate: '2027-01-02', limit: 5 });
+```
+
+`rotate` is the issue date (`'YYYY-MM-DD'`, a `Date`, or `true` for today in UTC). Each day shows
+the next `limit` sites of `network`, so consecutive issues never repeat and every site comes round
+once every `ceil(n / limit)` days. The sender is still never shown.
+
+`network` is every site in the Profullstack site list that answered 200, with its own `<title>` and
+meta description (curated `properties` copy wins). Regenerate it with
+`node scripts/build-network.js ~/list.txt` (checks new hosts once, results cached in
+`scripts/network-status.json`; `--recheck` checks all again). Retired apps and "coming soon" pages
+are left out.
+
 ## Audiences
 
 | key | reader | first picks |

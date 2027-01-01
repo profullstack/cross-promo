@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// cross-promo show --site saasrow.com --audience makers [--format text|markdown|html|json] [--limit 4] [--seed you@x.com] [--bundled]
+// cross-promo show --site saasrow.com --audience makers [--format text|markdown|html|json] [--limit 4] [--seed you@x.com] [--rotate YYYY-MM-DD|true] [--bundled]
 // cross-promo audiences
 // cross-promo catalog [--bundled]
 import { promoBlock, getCatalog, audiences } from '../src/index.js';
@@ -21,6 +21,7 @@ if (cmd === 'audiences') {
     audience: args.audience ? String(args.audience).split(',') : undefined,
     limit: args.limit ? Number(args.limit) : undefined,
     seed: args.seed,
+    rotate: args.rotate,
     utm: args['no-utm'] ? false : undefined,
     fetchOptions: { bundled: !!args.bundled },
   });
